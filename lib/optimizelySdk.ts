@@ -23,12 +23,13 @@ function getClient() {
 export async function sdkFetch(
   query: string,
   variables: Record<string, unknown> = {},
+  cache: boolean = false,
 ) {
   const data = await getClient().request(
     query,
     variables,
     undefined,
-    false
+    cache
   );
 
   return {

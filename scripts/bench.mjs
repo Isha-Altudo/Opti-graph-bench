@@ -10,6 +10,7 @@ const base = arg("base", "http://localhost:3000");
 const runs = Number(arg("runs", 40));
 const warmup = Number(arg("warmup", 3));
 const rounds = Number(arg("rounds", 3));
+const cache = arg("cache", "false");
 
 const paths = ["direct", "sdk"];
 const queries = ["simple", "complex"];
@@ -20,6 +21,10 @@ if (
   !Number.isInteger(rounds) || rounds < 1
 ) {
   throw new Error("Invalid benchmark configuration");
+}
+
+if (cache !== "true" && cache !== "false") {
+  throw new Error(`Invalid --cache "${cache}" (use true or false)`);
 }
 
 const sleep = (ms) =>
@@ -51,7 +56,7 @@ async function once(path, query) {
   const start = performance.now();
 
   const res = await fetch(
-    `${base}/api/bench/${path}?query=${query}`,
+    `${base}/api/bench/${path}?query=${query}&cache=${cache}`,
     { cache: "no-store" }
   );
 
@@ -177,6 +182,7 @@ writeFileSync(
   JSON.stringify(
     {
       base,
+      cache: cache === "true",
       runs,
       warmup,
       rounds,

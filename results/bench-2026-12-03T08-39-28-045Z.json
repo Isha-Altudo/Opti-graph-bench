@@ -1,0 +1,105 @@
+{
+  "base": "http://localhost:3000",
+  "cache": false,
+  "runs": 40,
+  "warmup": 3,
+  "rounds": 3,
+  "results": [
+    {
+      "path": "direct",
+      "query": "simple",
+      "expectedRuns": 120,
+      "successfulRuns": 120,
+      "failedRuns": 0,
+      "bytes": 194,
+      "bytesConsistent": true,
+      "upstreamMs": {
+        "min": 256.48560000024736,
+        "median": 285.4843000001274,
+        "p95": 323.8098999997601,
+        "max": 384.341899999883,
+        "mean": 287.3095783333294
+      },
+      "totalMs": {
+        "min": 260.1056000000026,
+        "median": 288.4058999999979,
+        "p95": 327.81419999999343,
+        "max": 388.1027000000031,
+        "mean": 290.7546691666666
+      },
+      "errors": []
+    },
+    {
+      "path": "sdk",
+      "query": "simple",
+      "expectedRuns": 120,
+      "successfulRuns": 120,
+      "failedRuns": 0,
+      "bytes": 194,
+      "bytesConsistent": true,
+      "upstreamMs": {
+        "min": 254.75,
+        "median": 282.1853000000119,
+        "p95": 336.26059999968857,
+        "max": 368.80420000012964,
+        "mean": 288.0279900000004
+      },
+      "totalMs": {
+        "min": 259.0619000000006,
+        "median": 285.65259999999944,
+        "p95": 339.0011999999988,
+        "max": 372.2684999999983,
+        "mean": 291.58947583333367
+      },
+      "errors": []
+    },
+    {
+      "path": "direct",
+      "query": "complex",
+      "expectedRuns": 120,
+      "successfulRuns": 120,
+      "failedRuns": 0,
+      "bytes": 29480,
+      "bytesConsistent": true,
+      "upstreamMs": {
+        "min": 272.93859999999404,
+        "median": 299.03969999961555,
+        "p95": 354.60510000027716,
+        "max": 674.7039999999106,
+        "mean": 310.7925208333453
+      },
+      "totalMs": {
+        "min": 276.06669999999576,
+        "median": 302.6339000000007,
+        "p95": 357.70849999999336,
+        "max": 677.9419999999955,
+        "mean": 314.0042408333332
+      },
+      "errors": []
+    },
+    {
+      "path": "sdk",
+      "query": "complex",
+      "expectedRuns": 120,
+      "successfulRuns": 120,
+      "failedRuns": 0,
+      "bytes": 29480,
+      "bytesConsistent": true,
+      "upstreamMs": {
+        "min": 266.7245000000112,
+        "median": 303.5279000001028,
+        "p95": 356.2673999997787,
+        "max": 375.1364000001922,
+        "mean": 306.9054091666786
+      },
+      "totalMs": {
+        "min": 269.97099999999045,
+        "median": 307.0737999999983,
+        "p95": 359.3109000000113,
+        "max": 378.5225000000064,
+        "mean": 310.13769583333317
+      },
+      "errors": []
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 export async function directFetch(
   query: string,
   variables: Record<string, unknown> = {},
+  cache: boolean = false,
 ) {
   const url = process.env.OPTIMIZELY_API_URL;
   const key = process.env.OPTIMIZELY_SINGLE_KEY;
@@ -11,7 +12,7 @@ export async function directFetch(
 
   const endpoint = new URL(url);
 
-  endpoint.searchParams.set("cache", "false");
+  endpoint.searchParams.set("cache", String(cache));
 
   const res = await fetch(endpoint.toString(), {
     method: "POST",
@@ -26,7 +27,6 @@ export async function directFetch(
       variables,
     }),
 
-    cache: "no-store",
   });
 
   const text = await res.text();
