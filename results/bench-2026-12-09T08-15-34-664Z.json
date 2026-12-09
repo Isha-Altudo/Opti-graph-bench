@@ -1,0 +1,105 @@
+{
+  "base": "https://opti-graph-bench.vercel.app",
+  "cache": false,
+  "runs": 40,
+  "warmup": 3,
+  "rounds": 3,
+  "results": [
+    {
+      "path": "direct",
+      "query": "simple",
+      "expectedRuns": 120,
+      "successfulRuns": 120,
+      "failedRuns": 0,
+      "bytes": 194,
+      "bytesConsistent": true,
+      "upstreamMs": {
+        "min": 288.3051120000018,
+        "median": 313.90893400000095,
+        "p95": 339.09200399999827,
+        "max": 396.8474830000014,
+        "mean": 316.5228600166665
+      },
+      "totalMs": {
+        "min": 549.5880999999936,
+        "median": 583.9054999999998,
+        "p95": 634.5331999999908,
+        "max": 764.9994000000006,
+        "mean": 589.5594783333332
+      },
+      "errors": []
+    },
+    {
+      "path": "sdk",
+      "query": "simple",
+      "expectedRuns": 120,
+      "successfulRuns": 120,
+      "failedRuns": 0,
+      "bytes": 194,
+      "bytesConsistent": true,
+      "upstreamMs": {
+        "min": 289.6519660000049,
+        "median": 313.4491340000004,
+        "p95": 343.7975680000018,
+        "max": 393.4870740000042,
+        "mean": 317.40449635000084
+      },
+      "totalMs": {
+        "min": 535.75,
+        "median": 582.2813000000024,
+        "p95": 623.7571000000025,
+        "max": 1101.6507999999885,
+        "mean": 588.0627749999993
+      },
+      "errors": []
+    },
+    {
+      "path": "direct",
+      "query": "complex",
+      "expectedRuns": 120,
+      "successfulRuns": 120,
+      "failedRuns": 0,
+      "bytes": 29480,
+      "bytesConsistent": true,
+      "upstreamMs": {
+        "min": 313.49290100001963,
+        "median": 338.78656800001045,
+        "p95": 363.02047600000515,
+        "max": 407.4076129999594,
+        "mean": 340.25881493333
+      },
+      "totalMs": {
+        "min": 555.1690999999992,
+        "median": 612.9729999999981,
+        "p95": 757.5013000000035,
+        "max": 1007.8103999999876,
+        "mean": 629.4576641666655
+      },
+      "errors": []
+    },
+    {
+      "path": "sdk",
+      "query": "complex",
+      "expectedRuns": 120,
+      "successfulRuns": 120,
+      "failedRuns": 0,
+      "bytes": 29480,
+      "bytesConsistent": true,
+      "upstreamMs": {
+        "min": 306.50783899999806,
+        "median": 337.47446900000796,
+        "p95": 372.78867300000275,
+        "max": 2589.6339670000016,
+        "mean": 363.8742782250005
+      },
+      "totalMs": {
+        "min": 558.9704999999958,
+        "median": 615.6328999999969,
+        "p95": 689.4751000000397,
+        "max": 2974.6657000000123,
+        "mean": 643.9495883333315
+      },
+      "errors": []
+    }
+  ]
+}

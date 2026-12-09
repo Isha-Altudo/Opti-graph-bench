@@ -1,0 +1,113 @@
+{
+  "base": "http://localhost:3000",
+  "cache": false,
+  "profile": "fast-4g",
+  "networkProfile": {
+    "offline": false,
+    "latency": 40,
+    "downloadThroughput": 1179648,
+    "uploadThroughput": 196608
+  },
+  "cpuRate": 4,
+  "runs": 40,
+  "warmup": 3,
+  "rounds": 3,
+  "results": [
+    {
+      "path": "direct",
+      "query": "simple",
+      "expectedRuns": 120,
+      "successfulRuns": 120,
+      "failedRuns": 0,
+      "bytes": 194,
+      "bytesConsistent": true,
+      "upstreamMs": {
+        "min": 241.09940000000643,
+        "median": 269.01720000000205,
+        "p95": 420.9766000000236,
+        "max": 513.1351999999897,
+        "mean": 293.5156741666684
+      },
+      "totalMs": {
+        "min": 254,
+        "median": 311.5,
+        "p95": 481.60000014305115,
+        "max": 539.4000000953674,
+        "mean": 335.7466666698456
+      },
+      "errors": []
+    },
+    {
+      "path": "sdk",
+      "query": "simple",
+      "expectedRuns": 120,
+      "successfulRuns": 120,
+      "failedRuns": 0,
+      "bytes": 194,
+      "bytesConsistent": true,
+      "upstreamMs": {
+        "min": 239.44210000001476,
+        "median": 270.6132000000216,
+        "p95": 367.87050000000454,
+        "max": 509.9854999999807,
+        "mean": 289.0152316666675
+      },
+      "totalMs": {
+        "min": 255.60000014305115,
+        "median": 319.7999999523163,
+        "p95": 433.5,
+        "max": 545.6000001430511,
+        "mean": 334.16916667421657
+      },
+      "errors": []
+    },
+    {
+      "path": "direct",
+      "query": "complex",
+      "expectedRuns": 120,
+      "successfulRuns": 120,
+      "failedRuns": 0,
+      "bytes": 29480,
+      "bytesConsistent": true,
+      "upstreamMs": {
+        "min": 256.8117000000202,
+        "median": 303.667999999976,
+        "p95": 396.85389999998733,
+        "max": 520.0044999999809,
+        "mean": 317.3959699999999
+      },
+      "totalMs": {
+        "min": 271.39999985694885,
+        "median": 368.2999999523163,
+        "p95": 479.5,
+        "max": 550.7999999523163,
+        "mean": 369.1016666432222
+      },
+      "errors": []
+    },
+    {
+      "path": "sdk",
+      "query": "complex",
+      "expectedRuns": 120,
+      "successfulRuns": 120,
+      "failedRuns": 0,
+      "bytes": 29480,
+      "bytesConsistent": true,
+      "upstreamMs": {
+        "min": 257.1420999999973,
+        "median": 283.6578000000154,
+        "p95": 383.2319000000134,
+        "max": 450.79590000002645,
+        "mean": 303.2705016666667
+      },
+      "totalMs": {
+        "min": 280.2000000476837,
+        "median": 331.7000000476837,
+        "p95": 458.5,
+        "max": 546.6000001430511,
+        "mean": 349.5941666742166
+      },
+      "errors": []
+    }
+  ]
+}

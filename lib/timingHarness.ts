@@ -36,10 +36,21 @@ export async function runHarness(
 
   const cache = cacheParam === "true";
 
+  const payloadParam = searchParams.get("payload") ?? "0";
+
+  if (payloadParam !== "0" && payloadParam !== "1") {
+    return NextResponse.json(
+      { error: `Invalid payload "${payloadParam}" (use 0 or 1)` },
+      { status: 400 },
+    );
+  }
+
+  const includePayload = payloadParam === "1";
+
   const start = performance.now();
 
   try {
-    const { bytes } = await fetcher(
+    const { data, bytes } = await fetcher(
       config.query,
       config.variables,
       cache,
@@ -52,7 +63,8 @@ export async function runHarness(
       query: name,
       cache,
       ms,
-      bytes
+      bytes,
+      ...(includePayload ? { data } : {}),
     });
   } catch (e) {
     return NextResponse.json(

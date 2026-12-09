@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "bench": "node scripts/bench.mjs"
+    "bench": "node scripts/bench.mjs",
+    "bench:browser": "node scripts/bench-browser.mjs"
   },
   "dependencies": {
     "@optimizely/cms-sdk": "^3.0.2",
@@ -22,6 +23,7 @@
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.4.3",
+    "playwright": "^1.65.2",
     "tailwindcss": "^4",
     "typescript": "^5"
   }
