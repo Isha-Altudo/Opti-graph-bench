@@ -1,0 +1,5137 @@
+{
+  "startedAt": "2026-12-09T14:18:12.717Z",
+  "finishedAt": "2026-12-09T14:32:27.138Z",
+  "projectId": "110548",
+  "location": "india",
+  "pagesFile": "scripts/debugbear-pages.json",
+  "pageCount": 32,
+  "rounds": 5,
+  "pollSeconds": 20,
+  "timeoutMinutes": 30,
+  "runs": [
+    {
+      "round": 1,
+      "orderIndex": 0,
+      "pageId": "796003",
+      "name": "sdk-complex-cache-off-slow-4g",
+      "approach": "sdk",
+      "query": "complex",
+      "cache": "off",
+      "device": "slow-4g",
+      "analysisId": "93339408",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339408",
+      "triggeredAt": "2026-12-09T14:18:13.303Z",
+      "finishedAt": "2026-12-09T14:19:26.415Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 147.8,
+        "tcpMs": 153.5,
+        "sslMs": 199.2,
+        "ttfbMs": 794.8,
+        "downloadMs": 15.299999999999955,
+        "totalMs": 1313.1,
+        "transferBytes": 2968,
+        "resourceBytes": 29572
+      }
+    },
+    {
+      "round": 1,
+      "orderIndex": 1,
+      "pageId": "796007",
+      "name": "direct-simple-cache-off-throttling-off",
+      "approach": "direct",
+      "query": "simple",
+      "cache": "off",
+      "device": "baseline",
+      "analysisId": "93339409",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339409",
+      "triggeredAt": "2026-12-09T14:18:14.622Z",
+      "finishedAt": "2026-12-09T14:19:26.926Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": null,
+        "tcpMs": 3.3000000000000007,
+        "sslMs": 10.9,
+        "ttfbMs": 575.5,
+        "downloadMs": 0.5,
+        "totalMs": 594.8,
+        "transferBytes": 503,
+        "resourceBytes": 286
+      }
+    },
+    {
+      "round": 1,
+      "orderIndex": 2,
+      "pageId": "796079",
+      "name": "sdk-simple-cache-off-fast-4g",
+      "approach": "sdk",
+      "query": "simple",
+      "cache": "off",
+      "device": "fast-4g",
+      "analysisId": "93339410",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339410",
+      "triggeredAt": "2026-12-09T14:18:15.134Z",
+      "finishedAt": "2026-12-09T14:19:27.311Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 37.1,
+        "tcpMs": 42.5,
+        "sslMs": 54.7,
+        "ttfbMs": 614.1,
+        "downloadMs": 0.7000000000000455,
+        "totalMs": 752.2,
+        "transferBytes": 493,
+        "resourceBytes": 283
+      }
+    },
+    {
+      "round": 1,
+      "orderIndex": 3,
+      "pageId": "795997",
+      "name": "direct-simple-cache-off-slow-4g",
+      "approach": "direct",
+      "query": "simple",
+      "cache": "off",
+      "device": "slow-4g",
+      "analysisId": "93339411",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339411",
+      "triggeredAt": "2026-12-09T14:18:16.462Z",
+      "finishedAt": "2026-12-09T14:19:27.746Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 140.3,
+        "tcpMs": 153.2,
+        "sslMs": 197.8,
+        "ttfbMs": 850.7,
+        "downloadMs": 2.2999999999999545,
+        "totalMs": 1349.8,
+        "transferBytes": 487,
+        "resourceBytes": 286
+      }
+    },
+    {
+      "round": 1,
+      "orderIndex": 4,
+      "pageId": "796084",
+      "name": "sdk-complex-cache-off-fast-4g",
+      "approach": "sdk",
+      "query": "complex",
+      "cache": "off",
+      "device": "fast-4g",
+      "analysisId": "93339412",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339412",
+      "triggeredAt": "2026-12-09T14:18:16.855Z",
+      "finishedAt": "2026-12-09T14:19:29.179Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 40.1,
+        "tcpMs": 42.8,
+        "sslMs": 55.39999999999999,
+        "ttfbMs": 619.7,
+        "downloadMs": 3.8999999999999773,
+        "totalMs": 765.3,
+        "transferBytes": 2957,
+        "resourceBytes": 29564
+      }
+    },
+    {
+      "round": 1,
+      "orderIndex": 5,
+      "pageId": "796013",
+      "name": "sdk-complex-cache-off-throttling-off",
+      "approach": "sdk",
+      "query": "complex",
+      "cache": "off",
+      "device": "baseline",
+      "analysisId": "93339413",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339413",
+      "triggeredAt": "2026-12-09T14:18:17.284Z",
+      "finishedAt": "2026-12-09T14:19:29.659Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": null,
+        "tcpMs": 13.399999999999999,
+        "sslMs": 13.399999999999999,
+        "ttfbMs": 638.5,
+        "downloadMs": 1,
+        "totalMs": 658.9,
+        "transferBytes": 2980,
+        "resourceBytes": 29572
+      }
+    },
+    {
+      "round": 1,
+      "orderIndex": 6,
+      "pageId": "796082",
+      "name": "sdk-simple-cache-on-fast-4g",
+      "approach": "sdk",
+      "query": "simple",
+      "cache": "on",
+      "device": "fast-4g",
+      "analysisId": "93339414",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339414",
+      "triggeredAt": "2026-12-09T14:18:17.685Z",
+      "finishedAt": "2026-12-09T14:19:30.100Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 37.6,
+        "tcpMs": 43.2,
+        "sslMs": 57.8,
+        "ttfbMs": 313.70000000000005,
+        "downloadMs": 0.8000000000000114,
+        "totalMs": 456.1,
+        "transferBytes": 495,
+        "resourceBytes": 282
+      }
+    },
+    {
+      "round": 1,
+      "orderIndex": 7,
+      "pageId": "796078",
+      "name": "direct-simple-cache-off-fast-4g",
+      "approach": "direct",
+      "query": "simple",
+      "cache": "off",
+      "device": "fast-4g",
+      "analysisId": "93339415",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339415",
+      "triggeredAt": "2026-12-09T14:18:19.025Z",
+      "finishedAt": "2026-12-09T14:19:30.612Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 33.9,
+        "tcpMs": 42.3,
+        "sslMs": 55.599999999999994,
+        "ttfbMs": 614.5,
+        "downloadMs": 0.8000000000000682,
+        "totalMs": 753.1,
+        "transferBytes": 496,
+        "resourceBytes": 285
+      }
+    },
+    {
+      "round": 1,
+      "orderIndex": 8,
+      "pageId": "796014",
+      "name": "sdk-complex-cache-on-throttling-off",
+      "approach": "sdk",
+      "query": "complex",
+      "cache": "on",
+      "device": "baseline",
+      "analysisId": "93339416",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339416",
+      "triggeredAt": "2026-12-09T14:18:20.355Z",
+      "finishedAt": "2026-12-09T14:19:31.028Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": null,
+        "tcpMs": 3.9000000000000004,
+        "sslMs": 12.4,
+        "ttfbMs": 270.7,
+        "downloadMs": 1,
+        "totalMs": 293,
+        "transferBytes": 2972,
+        "resourceBytes": 29570
+      }
+    },
+    {
+      "round": 1,
+      "orderIndex": 9,
+      "pageId": "796016",
+      "name": "direct-simple-cache-on-slow-3g",
+      "approach": "direct",
+      "query": "simple",
+      "cache": "on",
+      "device": "slow-3g",
+      "analysisId": "93339417",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339417",
+      "triggeredAt": "2026-12-09T14:18:20.750Z",
+      "finishedAt": "2026-12-09T14:19:31.535Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 426.6,
+        "tcpMs": 406.4,
+        "sslMs": 563.9,
+        "ttfbMs": 678.8,
+        "downloadMs": 7.599999999999909,
+        "totalMs": 2085.2,
+        "transferBytes": 478,
+        "resourceBytes": 283
+      }
+    },
+    {
+      "round": 1,
+      "orderIndex": 10,
+      "pageId": "795999",
+      "name": "direct-complex-cache-on-slow-4g",
+      "approach": "direct",
+      "query": "complex",
+      "cache": "on",
+      "device": "slow-4g",
+      "analysisId": "93339418",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339418",
+      "triggeredAt": "2026-12-09T14:18:21.158Z",
+      "finishedAt": "2026-12-09T14:20:02.460Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 152,
+        "tcpMs": 153.7,
+        "sslMs": 196.3,
+        "ttfbMs": 405.00000000000006,
+        "downloadMs": 14.599999999999909,
+        "totalMs": 922.8,
+        "transferBytes": 2954,
+        "resourceBytes": 29573
+      }
+    },
+    {
+      "round": 1,
+      "orderIndex": 11,
+      "pageId": "796018",
+      "name": "direct-complex-cache-on-slow-3g",
+      "approach": "direct",
+      "query": "complex",
+      "cache": "on",
+      "device": "slow-3g",
+      "analysisId": "93339419",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339419",
+      "triggeredAt": "2026-12-09T14:18:22.002Z",
+      "finishedAt": "2026-12-09T14:20:02.965Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 553.5,
+        "tcpMs": 405.5,
+        "sslMs": 563.8,
+        "ttfbMs": 709.5999999999999,
+        "downloadMs": 60.30000000000018,
+        "totalMs": 2294,
+        "transferBytes": 2932,
+        "resourceBytes": 29573
+      }
+    },
+    {
+      "round": 1,
+      "orderIndex": 12,
+      "pageId": "796009",
+      "name": "direct-complex-cache-off-throttling-off",
+      "approach": "direct",
+      "query": "complex",
+      "cache": "off",
+      "device": "baseline",
+      "analysisId": "93339420",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339420",
+      "triggeredAt": "2026-12-09T14:18:22.507Z",
+      "finishedAt": "2026-12-09T14:20:03.484Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 1.7000000000000002,
+        "tcpMs": 4.1,
+        "sslMs": 11,
+        "ttfbMs": 602.0999999999999,
+        "downloadMs": 1.8000000000000682,
+        "totalMs": 622.1,
+        "transferBytes": 2984,
+        "resourceBytes": 29574
+      }
+    },
+    {
+      "round": 1,
+      "orderIndex": 13,
+      "pageId": "796008",
+      "name": "direct-complex-cache-on-throttling-off",
+      "approach": "direct",
+      "query": "complex",
+      "cache": "on",
+      "device": "baseline",
+      "analysisId": "93339421",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339421",
+      "triggeredAt": "2026-12-09T14:18:22.940Z",
+      "finishedAt": "2026-12-09T14:20:03.917Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 2.3,
+        "tcpMs": 5.7,
+        "sslMs": 13.7,
+        "ttfbMs": 264.5,
+        "downloadMs": 1.1000000000000227,
+        "totalMs": 289.8,
+        "transferBytes": 2933,
+        "resourceBytes": 29573
+      }
+    },
+    {
+      "round": 1,
+      "orderIndex": 14,
+      "pageId": "796011",
+      "name": "sdk-simple-cache-off-throttling-off",
+      "approach": "sdk",
+      "query": "simple",
+      "cache": "off",
+      "device": "baseline",
+      "analysisId": "93339422",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339422",
+      "triggeredAt": "2026-12-09T14:18:23.321Z",
+      "finishedAt": "2026-12-09T14:20:04.365Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": null,
+        "tcpMs": 1.1,
+        "sslMs": 11.200000000000001,
+        "ttfbMs": 836.6,
+        "downloadMs": 0.8999999999999773,
+        "totalMs": 851.3,
+        "transferBytes": 495,
+        "resourceBytes": 282
+      }
+    },
+    {
+      "round": 1,
+      "orderIndex": 15,
+      "pageId": "796010",
+      "name": "sdk-simple-cache-on-throttling-off",
+      "approach": "sdk",
+      "query": "simple",
+      "cache": "on",
+      "device": "baseline",
+      "analysisId": "93339423",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339423",
+      "triggeredAt": "2026-12-09T14:18:23.707Z",
+      "finishedAt": "2026-12-09T14:20:04.814Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": null,
+        "tcpMs": 1.6999999999999997,
+        "sslMs": 11.7,
+        "ttfbMs": 782.6,
+        "downloadMs": 0.8999999999999773,
+        "totalMs": 799.6,
+        "transferBytes": 495,
+        "resourceBytes": 280
+      }
+    },
+    {
+      "round": 1,
+      "orderIndex": 16,
+      "pageId": "796012",
+      "name": "direct-simple-cache-on-throttling-off",
+      "approach": "direct",
+      "query": "simple",
+      "cache": "on",
+      "device": "baseline",
+      "analysisId": "93339424",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339424",
+      "triggeredAt": "2026-12-09T14:18:24.151Z",
+      "finishedAt": "2026-12-09T14:20:05.206Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": null,
+        "tcpMs": 1.7999999999999998,
+        "sslMs": 10.5,
+        "ttfbMs": 252.6,
+        "downloadMs": 1,
+        "totalMs": 267.5,
+        "transferBytes": 503,
+        "resourceBytes": 285
+      }
+    },
+    {
+      "round": 1,
+      "orderIndex": 17,
+      "pageId": "796022",
+      "name": "sdk-complex-cache-on-slow-3g",
+      "approach": "sdk",
+      "query": "complex",
+      "cache": "on",
+      "device": "slow-3g",
+      "analysisId": "93339425",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339425",
+      "triggeredAt": "2026-12-09T14:18:24.656Z",
+      "finishedAt": "2026-12-09T14:20:05.735Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 404.2,
+        "tcpMs": 405.7,
+        "sslMs": 564.6,
+        "ttfbMs": 706.8000000000002,
+        "downloadMs": 60.19999999999982,
+        "totalMs": 2143.1,
+        "transferBytes": 2980,
+        "resourceBytes": 29571
+      }
+    },
+    {
+      "round": 1,
+      "orderIndex": 18,
+      "pageId": "796000",
+      "name": "direct-complex-cache-off-slow-4g",
+      "approach": "direct",
+      "query": "complex",
+      "cache": "off",
+      "device": "slow-4g",
+      "analysisId": "93339426",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339426",
+      "triggeredAt": "2026-12-09T14:18:25.067Z",
+      "finishedAt": "2026-12-09T14:20:06.247Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 148.1,
+        "tcpMs": 152.7,
+        "sslMs": 196.5,
+        "ttfbMs": 755.1,
+        "downloadMs": 15.200000000000045,
+        "totalMs": 1269.2,
+        "transferBytes": 2969,
+        "resourceBytes": 29574
+      }
+    },
+    {
+      "round": 1,
+      "orderIndex": 19,
+      "pageId": "796083",
+      "name": "direct-simple-cache-on-fast-4g",
+      "approach": "direct",
+      "query": "simple",
+      "cache": "on",
+      "device": "fast-4g",
+      "analysisId": "93339427",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339427",
+      "triggeredAt": "2026-12-09T14:18:25.446Z",
+      "finishedAt": "2026-12-09T14:20:06.658Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 33.4,
+        "tcpMs": 42.99999999999999,
+        "sslMs": 55.400000000000006,
+        "ttfbMs": 308.5,
+        "downloadMs": 1,
+        "totalMs": 444,
+        "transferBytes": 497,
+        "resourceBytes": 285
+      }
+    },
+    {
+      "round": 1,
+      "orderIndex": 20,
+      "pageId": "796017",
+      "name": "direct-complex-cache-off-slow-3g",
+      "approach": "direct",
+      "query": "complex",
+      "cache": "off",
+      "device": "slow-3g",
+      "analysisId": "93339428",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339428",
+      "triggeredAt": "2026-12-09T14:18:25.843Z",
+      "finishedAt": "2026-12-09T14:20:07.168Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 476.3,
+        "tcpMs": 405.59999999999997,
+        "sslMs": 566.2,
+        "ttfbMs": 1037.6999999999998,
+        "downloadMs": 60.80000000000018,
+        "totalMs": 2549.5,
+        "transferBytes": 2966,
+        "resourceBytes": 29575
+      }
+    },
+    {
+      "round": 1,
+      "orderIndex": 21,
+      "pageId": "796020",
+      "name": "sdk-simple-cache-off-slow-3g",
+      "approach": "sdk",
+      "query": "simple",
+      "cache": "off",
+      "device": "slow-3g",
+      "analysisId": "93339429",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339429",
+      "triggeredAt": "2026-12-09T14:18:26.294Z",
+      "finishedAt": "2026-12-09T14:20:07.578Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 404.4,
+        "tcpMs": 405.9,
+        "sslMs": 564.6999999999999,
+        "ttfbMs": 1005.2000000000003,
+        "downloadMs": 11.299999999999727,
+        "totalMs": 2394.1,
+        "transferBytes": 496,
+        "resourceBytes": 282
+      }
+    },
+    {
+      "round": 1,
+      "orderIndex": 22,
+      "pageId": "796004",
+      "name": "sdk-complex-cache-on-slow-4g",
+      "approach": "sdk",
+      "query": "complex",
+      "cache": "on",
+      "device": "slow-4g",
+      "analysisId": "93339430",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339430",
+      "triggeredAt": "2026-12-09T14:18:26.705Z",
+      "finishedAt": "2026-12-09T14:20:08.092Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 150.3,
+        "tcpMs": 153.60000000000002,
+        "sslMs": 196.79999999999995,
+        "ttfbMs": 449.30000000000007,
+        "downloadMs": 15.199999999999932,
+        "totalMs": 966.4,
+        "transferBytes": 2971,
+        "resourceBytes": 29570
+      }
+    },
+    {
+      "round": 1,
+      "orderIndex": 23,
+      "pageId": "796019",
+      "name": "sdk-simple-cache-on-slow-3g",
+      "approach": "sdk",
+      "query": "simple",
+      "cache": "on",
+      "device": "slow-3g",
+      "analysisId": "93339431",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339431",
+      "triggeredAt": "2026-12-09T14:18:27.103Z",
+      "finishedAt": "2026-12-09T14:20:08.525Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 407.40000000000003,
+        "tcpMs": 405.09999999999997,
+        "sslMs": 564.4,
+        "ttfbMs": 704.0000000000002,
+        "downloadMs": 10.199999999999818,
+        "totalMs": 2092.5,
+        "transferBytes": 492,
+        "resourceBytes": 281
+      }
+    },
+    {
+      "round": 1,
+      "orderIndex": 24,
+      "pageId": "796085",
+      "name": "sdk-complex-cache-on-fast-4g",
+      "approach": "sdk",
+      "query": "complex",
+      "cache": "on",
+      "device": "fast-4g",
+      "analysisId": "93339432",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339432",
+      "triggeredAt": "2026-12-09T14:18:27.523Z",
+      "finishedAt": "2026-12-09T14:20:10.344Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 39.7,
+        "tcpMs": 42.39999999999999,
+        "sslMs": 53.80000000000001,
+        "ttfbMs": 288.20000000000005,
+        "downloadMs": 5.199999999999989,
+        "totalMs": 432.3,
+        "transferBytes": 2961,
+        "resourceBytes": 29571
+      }
+    },
+    {
+      "round": 1,
+      "orderIndex": 25,
+      "pageId": "796081",
+      "name": "direct-complex-cache-on-fast-4g",
+      "approach": "direct",
+      "query": "complex",
+      "cache": "on",
+      "device": "fast-4g",
+      "analysisId": "93339433",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339433",
+      "triggeredAt": "2026-12-09T14:18:28.037Z",
+      "finishedAt": "2026-12-09T14:20:10.735Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 34.9,
+        "tcpMs": 42.800000000000004,
+        "sslMs": 54.599999999999994,
+        "ttfbMs": 333.6,
+        "downloadMs": 4.199999999999989,
+        "totalMs": 471.3,
+        "transferBytes": 2955,
+        "resourceBytes": 29573
+      }
+    },
+    {
+      "round": 1,
+      "orderIndex": 26,
+      "pageId": "796002",
+      "name": "sdk-simple-cache-on-slow-4g",
+      "approach": "sdk",
+      "query": "simple",
+      "cache": "on",
+      "device": "slow-4g",
+      "analysisId": "93339434",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339434",
+      "triggeredAt": "2026-12-09T14:18:28.649Z",
+      "finishedAt": "2026-12-09T14:20:35.015Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 146.9,
+        "tcpMs": 153.3,
+        "sslMs": 195.59999999999997,
+        "ttfbMs": 422.7,
+        "downloadMs": 3.2000000000000455,
+        "totalMs": 923.6,
+        "transferBytes": 495,
+        "resourceBytes": 281
+      }
+    },
+    {
+      "round": 1,
+      "orderIndex": 27,
+      "pageId": "796001",
+      "name": "sdk-simple-cache-off-slow-4g",
+      "approach": "sdk",
+      "query": "simple",
+      "cache": "off",
+      "device": "slow-4g",
+      "analysisId": "93339435",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339435",
+      "triggeredAt": "2026-12-09T14:18:29.175Z",
+      "finishedAt": "2026-12-09T14:20:35.428Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 152.2,
+        "tcpMs": 153.60000000000002,
+        "sslMs": 197.2,
+        "ttfbMs": 894.3,
+        "downloadMs": 2.900000000000091,
+        "totalMs": 1401.7,
+        "transferBytes": 493,
+        "resourceBytes": 282
+      }
+    },
+    {
+      "round": 1,
+      "orderIndex": 28,
+      "pageId": "796080",
+      "name": "direct-complex-cache-off-fast-4g",
+      "approach": "direct",
+      "query": "complex",
+      "cache": "off",
+      "device": "fast-4g",
+      "analysisId": "93339436",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339436",
+      "triggeredAt": "2026-12-09T14:18:29.571Z",
+      "finishedAt": "2026-12-09T14:20:35.836Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 35.5,
+        "tcpMs": 42.8,
+        "sslMs": 55,
+        "ttfbMs": 657.1999999999999,
+        "downloadMs": 5.300000000000068,
+        "totalMs": 797.1,
+        "transferBytes": 2963,
+        "resourceBytes": 29575
+      }
+    },
+    {
+      "round": 1,
+      "orderIndex": 29,
+      "pageId": "795998",
+      "name": "direct-simple-cache-on-slow-4g",
+      "approach": "direct",
+      "query": "simple",
+      "cache": "on",
+      "device": "slow-4g",
+      "analysisId": "93339437",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339437",
+      "triggeredAt": "2026-12-09T14:18:29.979Z",
+      "finishedAt": "2026-12-09T14:20:36.350Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 147.3,
+        "tcpMs": 153.7,
+        "sslMs": 198.10000000000002,
+        "ttfbMs": 457.90000000000003,
+        "downloadMs": 3,
+        "totalMs": 963.2,
+        "transferBytes": 496,
+        "resourceBytes": 284
+      }
+    },
+    {
+      "round": 1,
+      "orderIndex": 30,
+      "pageId": "796021",
+      "name": "sdk-complex-cache-off-slow-3g",
+      "approach": "sdk",
+      "query": "complex",
+      "cache": "off",
+      "device": "slow-3g",
+      "analysisId": "93339438",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339438",
+      "triggeredAt": "2026-12-09T14:18:30.390Z",
+      "finishedAt": "2026-12-09T14:20:36.862Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 408,
+        "tcpMs": 405.69999999999993,
+        "sslMs": 564.7,
+        "ttfbMs": 1079.5,
+        "downloadMs": 60.69999999999982,
+        "totalMs": 2520.2,
+        "transferBytes": 2962,
+        "resourceBytes": 29571
+      }
+    },
+    {
+      "round": 1,
+      "orderIndex": 31,
+      "pageId": "796015",
+      "name": "direct-simple-cache-off-slow-3g",
+      "approach": "direct",
+      "query": "simple",
+      "cache": "off",
+      "device": "slow-3g",
+      "analysisId": "93339439",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339439",
+      "triggeredAt": "2026-12-09T14:18:30.800Z",
+      "finishedAt": "2026-12-09T14:20:37.374Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 402.4,
+        "tcpMs": 405.5,
+        "sslMs": 564.6,
+        "ttfbMs": 1124.1999999999998,
+        "downloadMs": 11.600000000000364,
+        "totalMs": 2509.8,
+        "transferBytes": 504,
+        "resourceBytes": 286
+      }
+    },
+    {
+      "round": 2,
+      "orderIndex": 0,
+      "pageId": "796009",
+      "name": "direct-complex-cache-off-throttling-off",
+      "approach": "direct",
+      "query": "complex",
+      "cache": "off",
+      "device": "baseline",
+      "analysisId": "93339897",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339897",
+      "triggeredAt": "2026-12-09T14:20:54.065Z",
+      "finishedAt": "2026-12-09T14:21:30.091Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 1.2999999999999998,
+        "tcpMs": 5.199999999999999,
+        "sslMs": 11.200000000000001,
+        "ttfbMs": 679.4000000000001,
+        "downloadMs": 0.6999999999999318,
+        "totalMs": 699.9,
+        "transferBytes": 2984,
+        "resourceBytes": 29574
+      }
+    },
+    {
+      "round": 2,
+      "orderIndex": 1,
+      "pageId": "796083",
+      "name": "direct-simple-cache-on-fast-4g",
+      "approach": "direct",
+      "query": "simple",
+      "cache": "on",
+      "device": "fast-4g",
+      "analysisId": "93339898",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339898",
+      "triggeredAt": "2026-12-09T14:20:54.578Z",
+      "finishedAt": "2026-12-09T14:22:06.773Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 34,
+        "tcpMs": 42.9,
+        "sslMs": 55.5,
+        "ttfbMs": 310.3,
+        "downloadMs": 0.8000000000000114,
+        "totalMs": 446.6,
+        "transferBytes": 496,
+        "resourceBytes": 284
+      }
+    },
+    {
+      "round": 2,
+      "orderIndex": 2,
+      "pageId": "796000",
+      "name": "direct-complex-cache-off-slow-4g",
+      "approach": "direct",
+      "query": "complex",
+      "cache": "off",
+      "device": "slow-4g",
+      "analysisId": "93339899",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339899",
+      "triggeredAt": "2026-12-09T14:20:55.088Z",
+      "finishedAt": "2026-12-09T14:22:07.183Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 153.7,
+        "tcpMs": 153.60000000000002,
+        "sslMs": 197.7,
+        "ttfbMs": 751.5000000000001,
+        "downloadMs": 15.399999999999864,
+        "totalMs": 1273.8,
+        "transferBytes": 2964,
+        "resourceBytes": 29575
+      }
+    },
+    {
+      "round": 2,
+      "orderIndex": 3,
+      "pageId": "795998",
+      "name": "direct-simple-cache-on-slow-4g",
+      "approach": "direct",
+      "query": "simple",
+      "cache": "on",
+      "device": "slow-4g",
+      "analysisId": "93339900",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339900",
+      "triggeredAt": "2026-12-09T14:20:55.600Z",
+      "finishedAt": "2026-12-09T14:22:07.694Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 148.6,
+        "tcpMs": 153.7,
+        "sslMs": 196.20000000000005,
+        "ttfbMs": 410,
+        "downloadMs": 3.7999999999999545,
+        "totalMs": 915.9,
+        "transferBytes": 494,
+        "resourceBytes": 284
+      }
+    },
+    {
+      "round": 2,
+      "orderIndex": 4,
+      "pageId": "796078",
+      "name": "direct-simple-cache-off-fast-4g",
+      "approach": "direct",
+      "query": "simple",
+      "cache": "off",
+      "device": "fast-4g",
+      "analysisId": "93339901",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339901",
+      "triggeredAt": "2026-12-09T14:20:56.057Z",
+      "finishedAt": "2026-12-09T14:22:08.208Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 36.4,
+        "tcpMs": 42.8,
+        "sslMs": 55.10000000000001,
+        "ttfbMs": 615.5,
+        "downloadMs": 0.6000000000000227,
+        "totalMs": 754,
+        "transferBytes": 501,
+        "resourceBytes": 286
+      }
+    },
+    {
+      "round": 2,
+      "orderIndex": 5,
+      "pageId": "796085",
+      "name": "sdk-complex-cache-on-fast-4g",
+      "approach": "sdk",
+      "query": "complex",
+      "cache": "on",
+      "device": "fast-4g",
+      "analysisId": "93339902",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339902",
+      "triggeredAt": "2026-12-09T14:20:56.531Z",
+      "finishedAt": "2026-12-09T14:22:08.720Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 35.5,
+        "tcpMs": 43.00000000000001,
+        "sslMs": 57.5,
+        "ttfbMs": 315.70000000000005,
+        "downloadMs": 4,
+        "totalMs": 459.1,
+        "transferBytes": 2989,
+        "resourceBytes": 29570
+      }
+    },
+    {
+      "round": 2,
+      "orderIndex": 6,
+      "pageId": "796020",
+      "name": "sdk-simple-cache-off-slow-3g",
+      "approach": "sdk",
+      "query": "simple",
+      "cache": "off",
+      "device": "slow-3g",
+      "analysisId": "93339903",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339903",
+      "triggeredAt": "2026-12-09T14:20:56.931Z",
+      "finishedAt": "2026-12-09T14:22:09.138Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 402.3,
+        "tcpMs": 406.49999999999994,
+        "sslMs": 566.1000000000001,
+        "ttfbMs": 995.9000000000001,
+        "downloadMs": 11.400000000000091,
+        "totalMs": 2383.8,
+        "transferBytes": 495,
+        "resourceBytes": 282
+      }
+    },
+    {
+      "round": 2,
+      "orderIndex": 7,
+      "pageId": "796021",
+      "name": "sdk-complex-cache-off-slow-3g",
+      "approach": "sdk",
+      "query": "complex",
+      "cache": "off",
+      "device": "slow-3g",
+      "analysisId": "93339904",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339904",
+      "triggeredAt": "2026-12-09T14:20:57.340Z",
+      "finishedAt": "2026-12-09T14:22:40.873Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 404.1,
+        "tcpMs": 405.79999999999995,
+        "sslMs": 563.9000000000001,
+        "ttfbMs": 1063.8,
+        "downloadMs": 61.5,
+        "totalMs": 2500.5,
+        "transferBytes": 2979,
+        "resourceBytes": 29572
+      }
+    },
+    {
+      "round": 2,
+      "orderIndex": 8,
+      "pageId": "796080",
+      "name": "direct-complex-cache-off-fast-4g",
+      "approach": "direct",
+      "query": "complex",
+      "cache": "off",
+      "device": "fast-4g",
+      "analysisId": "93339905",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339905",
+      "triggeredAt": "2026-12-09T14:20:57.751Z",
+      "finishedAt": "2026-12-09T14:22:41.280Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 38.199999999999996,
+        "tcpMs": 42.4,
+        "sslMs": 53.3,
+        "ttfbMs": 660.4,
+        "downloadMs": 3.5,
+        "totalMs": 799,
+        "transferBytes": 2965,
+        "resourceBytes": 29575
+      }
+    },
+    {
+      "round": 2,
+      "orderIndex": 9,
+      "pageId": "796081",
+      "name": "direct-complex-cache-on-fast-4g",
+      "approach": "direct",
+      "query": "complex",
+      "cache": "on",
+      "device": "fast-4g",
+      "analysisId": "93339906",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339906",
+      "triggeredAt": "2026-12-09T14:20:58.165Z",
+      "finishedAt": "2026-12-09T14:22:41.799Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 37.699999999999996,
+        "tcpMs": 42.900000000000006,
+        "sslMs": 54.2,
+        "ttfbMs": 302.1,
+        "downloadMs": 3.3000000000000114,
+        "totalMs": 441.8,
+        "transferBytes": 2983,
+        "resourceBytes": 29574
+      }
+    },
+    {
+      "round": 2,
+      "orderIndex": 10,
+      "pageId": "796008",
+      "name": "direct-complex-cache-on-throttling-off",
+      "approach": "direct",
+      "query": "complex",
+      "cache": "on",
+      "device": "baseline",
+      "analysisId": "93339907",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339907",
+      "triggeredAt": "2026-12-09T14:20:58.559Z",
+      "finishedAt": "2026-12-09T14:22:42.260Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 2.2,
+        "tcpMs": 5.199999999999999,
+        "sslMs": 11.500000000000002,
+        "ttfbMs": 285.59999999999997,
+        "downloadMs": 0.8000000000000114,
+        "totalMs": 307,
+        "transferBytes": 2953,
+        "resourceBytes": 29573
+      }
+    },
+    {
+      "round": 2,
+      "orderIndex": 11,
+      "pageId": "796010",
+      "name": "sdk-simple-cache-on-throttling-off",
+      "approach": "sdk",
+      "query": "simple",
+      "cache": "on",
+      "device": "baseline",
+      "analysisId": "93339908",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339908",
+      "triggeredAt": "2026-12-09T14:20:59.081Z",
+      "finishedAt": "2026-12-09T14:22:42.716Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 0.9000000000000001,
+        "tcpMs": 5,
+        "sslMs": 12.7,
+        "ttfbMs": 244.89999999999998,
+        "downloadMs": 1.5,
+        "totalMs": 266.9,
+        "transferBytes": 493,
+        "resourceBytes": 281
+      }
+    },
+    {
+      "round": 2,
+      "orderIndex": 12,
+      "pageId": "796011",
+      "name": "sdk-simple-cache-off-throttling-off",
+      "approach": "sdk",
+      "query": "simple",
+      "cache": "off",
+      "device": "baseline",
+      "analysisId": "93339909",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339909",
+      "triggeredAt": "2026-12-09T14:20:59.593Z",
+      "finishedAt": "2026-12-09T14:22:43.102Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": null,
+        "tcpMs": 3,
+        "sslMs": 10.600000000000001,
+        "ttfbMs": 619.9,
+        "downloadMs": 0.7000000000000455,
+        "totalMs": 637,
+        "transferBytes": 494,
+        "resourceBytes": 282
+      }
+    },
+    {
+      "round": 2,
+      "orderIndex": 13,
+      "pageId": "796082",
+      "name": "sdk-simple-cache-on-fast-4g",
+      "approach": "sdk",
+      "query": "simple",
+      "cache": "on",
+      "device": "fast-4g",
+      "analysisId": "93339910",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339910",
+      "triggeredAt": "2026-12-09T14:21:00.037Z",
+      "finishedAt": "2026-12-09T14:22:43.536Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 40,
+        "tcpMs": 42.3,
+        "sslMs": 53.80000000000001,
+        "ttfbMs": 324.6,
+        "downloadMs": 1.3999999999999773,
+        "totalMs": 463.9,
+        "transferBytes": 494,
+        "resourceBytes": 281
+      }
+    },
+    {
+      "round": 2,
+      "orderIndex": 14,
+      "pageId": "796013",
+      "name": "sdk-complex-cache-off-throttling-off",
+      "approach": "sdk",
+      "query": "complex",
+      "cache": "off",
+      "device": "baseline",
+      "analysisId": "93339911",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339911",
+      "triggeredAt": "2026-12-09T14:21:00.455Z",
+      "finishedAt": "2026-12-09T14:23:11.594Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 3.5999999999999996,
+        "tcpMs": 4.7,
+        "sslMs": 10.8,
+        "ttfbMs": 608.2,
+        "downloadMs": 0.6999999999999318,
+        "totalMs": 630.3,
+        "transferBytes": 2978,
+        "resourceBytes": 29572
+      }
+    },
+    {
+      "round": 2,
+      "orderIndex": 15,
+      "pageId": "796022",
+      "name": "sdk-complex-cache-on-slow-3g",
+      "approach": "sdk",
+      "query": "complex",
+      "cache": "on",
+      "device": "slow-3g",
+      "analysisId": "93339912",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339912",
+      "triggeredAt": "2026-12-09T14:21:00.856Z",
+      "finishedAt": "2026-12-09T14:23:12.106Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 404.1,
+        "tcpMs": 405.6,
+        "sslMs": 566.3,
+        "ttfbMs": 713.9000000000001,
+        "downloadMs": 60.19999999999982,
+        "totalMs": 2151.7,
+        "transferBytes": 2990,
+        "resourceBytes": 29570
+      }
+    },
+    {
+      "round": 2,
+      "orderIndex": 16,
+      "pageId": "796007",
+      "name": "direct-simple-cache-off-throttling-off",
+      "approach": "direct",
+      "query": "simple",
+      "cache": "off",
+      "device": "baseline",
+      "analysisId": "93339913",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339913",
+      "triggeredAt": "2026-12-09T14:21:01.335Z",
+      "finishedAt": "2026-12-09T14:23:12.493Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 4,
+        "tcpMs": 5.800000000000001,
+        "sslMs": 10.7,
+        "ttfbMs": 571.2,
+        "downloadMs": 1,
+        "totalMs": 592.7,
+        "transferBytes": 498,
+        "resourceBytes": 286
+      }
+    },
+    {
+      "round": 2,
+      "orderIndex": 17,
+      "pageId": "796017",
+      "name": "direct-complex-cache-off-slow-3g",
+      "approach": "direct",
+      "query": "complex",
+      "cache": "off",
+      "device": "slow-3g",
+      "analysisId": "93339914",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339914",
+      "triggeredAt": "2026-12-09T14:21:01.713Z",
+      "finishedAt": "2026-12-09T14:23:40.164Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 406,
+        "tcpMs": 405.3,
+        "sslMs": 563.6,
+        "ttfbMs": 1006.9999999999998,
+        "downloadMs": 60.70000000000027,
+        "totalMs": 2444.9,
+        "transferBytes": 2965,
+        "resourceBytes": 29575
+      }
+    },
+    {
+      "round": 2,
+      "orderIndex": 18,
+      "pageId": "796084",
+      "name": "sdk-complex-cache-off-fast-4g",
+      "approach": "sdk",
+      "query": "complex",
+      "cache": "off",
+      "device": "fast-4g",
+      "analysisId": "93339915",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339915",
+      "triggeredAt": "2026-12-09T14:21:02.122Z",
+      "finishedAt": "2026-12-09T14:23:40.573Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 35.3,
+        "tcpMs": 43.2,
+        "sslMs": 56,
+        "ttfbMs": 681.7,
+        "downloadMs": 4.899999999999977,
+        "totalMs": 824.1,
+        "transferBytes": 2980,
+        "resourceBytes": 29572
+      }
+    },
+    {
+      "round": 2,
+      "orderIndex": 19,
+      "pageId": "796014",
+      "name": "sdk-complex-cache-on-throttling-off",
+      "approach": "sdk",
+      "query": "complex",
+      "cache": "on",
+      "device": "baseline",
+      "analysisId": "93339916",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339916",
+      "triggeredAt": "2026-12-09T14:21:02.544Z",
+      "finishedAt": "2026-12-09T14:23:41.051Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 2.8,
+        "tcpMs": 4.7,
+        "sslMs": 10.7,
+        "ttfbMs": 260.7,
+        "downloadMs": 1.5,
+        "totalMs": 281.4,
+        "transferBytes": 2990,
+        "resourceBytes": 29570
+      }
+    },
+    {
+      "round": 2,
+      "orderIndex": 20,
+      "pageId": "796004",
+      "name": "sdk-complex-cache-on-slow-4g",
+      "approach": "sdk",
+      "query": "complex",
+      "cache": "on",
+      "device": "slow-4g",
+      "analysisId": "93339917",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339917",
+      "triggeredAt": "2026-12-09T14:21:02.972Z",
+      "finishedAt": "2026-12-09T14:23:41.441Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 145.20000000000002,
+        "tcpMs": 157.1,
+        "sslMs": 198.2,
+        "ttfbMs": 439.09999999999997,
+        "downloadMs": 15.300000000000068,
+        "totalMs": 956.6,
+        "transferBytes": 2988,
+        "resourceBytes": 29570
+      }
+    },
+    {
+      "round": 2,
+      "orderIndex": 21,
+      "pageId": "796012",
+      "name": "direct-simple-cache-on-throttling-off",
+      "approach": "direct",
+      "query": "simple",
+      "cache": "on",
+      "device": "baseline",
+      "analysisId": "93339918",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339918",
+      "triggeredAt": "2026-12-09T14:21:03.484Z",
+      "finishedAt": "2026-12-09T14:23:41.890Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": null,
+        "tcpMs": 1.9000000000000001,
+        "sslMs": 9.9,
+        "ttfbMs": 331.2,
+        "downloadMs": 0.8000000000000114,
+        "totalMs": 345.5,
+        "transferBytes": 493,
+        "resourceBytes": 284
+      }
+    },
+    {
+      "round": 2,
+      "orderIndex": 22,
+      "pageId": "796002",
+      "name": "sdk-simple-cache-on-slow-4g",
+      "approach": "sdk",
+      "query": "simple",
+      "cache": "on",
+      "device": "slow-4g",
+      "analysisId": "93339919",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339919",
+      "triggeredAt": "2026-12-09T14:21:04.615Z",
+      "finishedAt": "2026-12-09T14:23:42.324Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 147,
+        "tcpMs": 152.90000000000003,
+        "sslMs": 199.2,
+        "ttfbMs": 435.30000000000007,
+        "downloadMs": 3,
+        "totalMs": 939.2,
+        "transferBytes": 494,
+        "resourceBytes": 281
+      }
+    },
+    {
+      "round": 2,
+      "orderIndex": 23,
+      "pageId": "796079",
+      "name": "sdk-simple-cache-off-fast-4g",
+      "approach": "sdk",
+      "query": "simple",
+      "cache": "off",
+      "device": "fast-4g",
+      "analysisId": "93339920",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339920",
+      "triggeredAt": "2026-12-09T14:21:05.124Z",
+      "finishedAt": "2026-12-09T14:23:42.814Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 37.1,
+        "tcpMs": 43.4,
+        "sslMs": 55.19999999999999,
+        "ttfbMs": 625,
+        "downloadMs": 0.599999999999909,
+        "totalMs": 762.3,
+        "transferBytes": 493,
+        "resourceBytes": 282
+      }
+    },
+    {
+      "round": 2,
+      "orderIndex": 24,
+      "pageId": "796001",
+      "name": "sdk-simple-cache-off-slow-4g",
+      "approach": "sdk",
+      "query": "simple",
+      "cache": "off",
+      "device": "slow-4g",
+      "analysisId": "93339922",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339922",
+      "triggeredAt": "2026-12-09T14:21:05.535Z",
+      "finishedAt": "2026-12-09T14:23:43.326Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 147.9,
+        "tcpMs": 153.29999999999998,
+        "sslMs": 197,
+        "ttfbMs": 747.0000000000001,
+        "downloadMs": 3.3999999999998636,
+        "totalMs": 1250.8,
+        "transferBytes": 495,
+        "resourceBytes": 282
+      }
+    },
+    {
+      "round": 2,
+      "orderIndex": 25,
+      "pageId": "796015",
+      "name": "direct-simple-cache-off-slow-3g",
+      "approach": "direct",
+      "query": "simple",
+      "cache": "off",
+      "device": "slow-3g",
+      "analysisId": "93339923",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339923",
+      "triggeredAt": "2026-12-09T14:21:06.049Z",
+      "finishedAt": "2026-12-09T14:23:43.736Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 401.5,
+        "tcpMs": 405.5,
+        "sslMs": 563.6,
+        "ttfbMs": 1015.8999999999999,
+        "downloadMs": 11.599999999999909,
+        "totalMs": 2399.7,
+        "transferBytes": 504,
+        "resourceBytes": 285
+      }
+    },
+    {
+      "round": 2,
+      "orderIndex": 26,
+      "pageId": "795999",
+      "name": "direct-complex-cache-on-slow-4g",
+      "approach": "direct",
+      "query": "complex",
+      "cache": "on",
+      "device": "slow-4g",
+      "analysisId": "93339924",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339924",
+      "triggeredAt": "2026-12-09T14:21:06.865Z",
+      "finishedAt": "2026-12-09T14:23:44.249Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 147.9,
+        "tcpMs": 153.7,
+        "sslMs": 197.8,
+        "ttfbMs": 407.2,
+        "downloadMs": 14.5,
+        "totalMs": 922.5,
+        "transferBytes": 2956,
+        "resourceBytes": 29573
+      }
+    },
+    {
+      "round": 2,
+      "orderIndex": 27,
+      "pageId": "796003",
+      "name": "sdk-complex-cache-off-slow-4g",
+      "approach": "sdk",
+      "query": "complex",
+      "cache": "off",
+      "device": "slow-4g",
+      "analysisId": "93339926",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339926",
+      "triggeredAt": "2026-12-09T14:21:07.580Z",
+      "finishedAt": "2026-12-09T14:24:07.183Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 147.5,
+        "tcpMs": 153.5,
+        "sslMs": 196.89999999999998,
+        "ttfbMs": 759.6,
+        "downloadMs": 15,
+        "totalMs": 1275,
+        "transferBytes": 2980,
+        "resourceBytes": 29571
+      }
+    },
+    {
+      "round": 2,
+      "orderIndex": 28,
+      "pageId": "795997",
+      "name": "direct-simple-cache-off-slow-4g",
+      "approach": "direct",
+      "query": "simple",
+      "cache": "off",
+      "device": "slow-4g",
+      "analysisId": "93339928",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339928",
+      "triggeredAt": "2026-12-09T14:21:08.093Z",
+      "finishedAt": "2026-12-09T14:24:07.697Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 148.9,
+        "tcpMs": 153.79999999999998,
+        "sslMs": 197,
+        "ttfbMs": 697.5999999999999,
+        "downloadMs": 3,
+        "totalMs": 1202.1,
+        "transferBytes": 505,
+        "resourceBytes": 286
+      }
+    },
+    {
+      "round": 2,
+      "orderIndex": 29,
+      "pageId": "796018",
+      "name": "direct-complex-cache-on-slow-3g",
+      "approach": "direct",
+      "query": "complex",
+      "cache": "on",
+      "device": "slow-3g",
+      "analysisId": "93339930",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339930",
+      "triggeredAt": "2026-12-09T14:21:08.605Z",
+      "finishedAt": "2026-12-09T14:24:08.209Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 415.2,
+        "tcpMs": 405.9,
+        "sslMs": 564.4000000000001,
+        "ttfbMs": 700.4999999999998,
+        "downloadMs": 59,
+        "totalMs": 2146.2,
+        "transferBytes": 2952,
+        "resourceBytes": 29573
+      }
+    },
+    {
+      "round": 2,
+      "orderIndex": 30,
+      "pageId": "796016",
+      "name": "direct-simple-cache-on-slow-3g",
+      "approach": "direct",
+      "query": "simple",
+      "cache": "on",
+      "device": "slow-3g",
+      "analysisId": "93339931",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339931",
+      "triggeredAt": "2026-12-09T14:21:09.117Z",
+      "finishedAt": "2026-12-09T14:24:08.722Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 404.8,
+        "tcpMs": 406.4,
+        "sslMs": 575.0999999999999,
+        "ttfbMs": 680,
+        "downloadMs": 10.200000000000273,
+        "totalMs": 2079.3,
+        "transferBytes": 503,
+        "resourceBytes": 285
+      }
+    },
+    {
+      "round": 2,
+      "orderIndex": 31,
+      "pageId": "796019",
+      "name": "sdk-simple-cache-on-slow-3g",
+      "approach": "sdk",
+      "query": "simple",
+      "cache": "on",
+      "device": "slow-3g",
+      "analysisId": "93339932",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339932",
+      "triggeredAt": "2026-12-09T14:21:09.630Z",
+      "finishedAt": "2026-12-09T14:24:09.234Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 406.2,
+        "tcpMs": 405.30000000000007,
+        "sslMs": 564,
+        "ttfbMs": 694.8999999999999,
+        "downloadMs": 11.5,
+        "totalMs": 2083.1,
+        "transferBytes": 495,
+        "resourceBytes": 282
+      }
+    },
+    {
+      "round": 3,
+      "orderIndex": 0,
+      "pageId": "796020",
+      "name": "sdk-simple-cache-off-slow-3g",
+      "approach": "sdk",
+      "query": "simple",
+      "cache": "off",
+      "device": "slow-3g",
+      "analysisId": "93339983",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339983",
+      "triggeredAt": "2026-12-09T14:24:24.900Z",
+      "finishedAt": "2026-12-09T14:24:59.604Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 413.3,
+        "tcpMs": 406.1,
+        "sslMs": 564.9999999999999,
+        "ttfbMs": 1439.5,
+        "downloadMs": 9.5,
+        "totalMs": 2834.6,
+        "transferBytes": 486,
+        "resourceBytes": 282
+      }
+    },
+    {
+      "round": 3,
+      "orderIndex": 1,
+      "pageId": "796004",
+      "name": "sdk-complex-cache-on-slow-4g",
+      "approach": "sdk",
+      "query": "complex",
+      "cache": "on",
+      "device": "slow-4g",
+      "analysisId": "93339984",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339984",
+      "triggeredAt": "2026-12-09T14:24:25.309Z",
+      "finishedAt": "2026-12-09T14:25:00.036Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 150.79999999999998,
+        "tcpMs": 153.9,
+        "sslMs": 197.10000000000002,
+        "ttfbMs": 414.5,
+        "downloadMs": 15.100000000000023,
+        "totalMs": 933.2,
+        "transferBytes": 2990,
+        "resourceBytes": 29570
+      }
+    },
+    {
+      "round": 3,
+      "orderIndex": 2,
+      "pageId": "795997",
+      "name": "direct-simple-cache-off-slow-4g",
+      "approach": "direct",
+      "query": "simple",
+      "cache": "off",
+      "device": "slow-4g",
+      "analysisId": "93339985",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339985",
+      "triggeredAt": "2026-12-09T14:24:25.822Z",
+      "finishedAt": "2026-12-09T14:25:00.548Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 146.4,
+        "tcpMs": 154,
+        "sslMs": 197.10000000000002,
+        "ttfbMs": 749.8000000000001,
+        "downloadMs": 6,
+        "totalMs": 1254.9,
+        "transferBytes": 503,
+        "resourceBytes": 286
+      }
+    },
+    {
+      "round": 3,
+      "orderIndex": 3,
+      "pageId": "796019",
+      "name": "sdk-simple-cache-on-slow-3g",
+      "approach": "sdk",
+      "query": "simple",
+      "cache": "on",
+      "device": "slow-3g",
+      "analysisId": "93339986",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339986",
+      "triggeredAt": "2026-12-09T14:24:26.247Z",
+      "finishedAt": "2026-12-09T14:25:34.898Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 405.4,
+        "tcpMs": 405.00000000000006,
+        "sslMs": 565.3,
+        "ttfbMs": 658.4000000000001,
+        "downloadMs": 11.5,
+        "totalMs": 2047,
+        "transferBytes": 494,
+        "resourceBytes": 282
+      }
+    },
+    {
+      "round": 3,
+      "orderIndex": 4,
+      "pageId": "796018",
+      "name": "direct-complex-cache-on-slow-3g",
+      "approach": "direct",
+      "query": "complex",
+      "cache": "on",
+      "device": "slow-3g",
+      "analysisId": "93339987",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339987",
+      "triggeredAt": "2026-12-09T14:24:26.743Z",
+      "finishedAt": "2026-12-09T14:25:35.364Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 404.2,
+        "tcpMs": 405.9,
+        "sslMs": 566.6000000000001,
+        "ttfbMs": 884.7999999999997,
+        "downloadMs": 57.90000000000009,
+        "totalMs": 2321.1,
+        "transferBytes": 2983,
+        "resourceBytes": 29574
+      }
+    },
+    {
+      "round": 3,
+      "orderIndex": 5,
+      "pageId": "796085",
+      "name": "sdk-complex-cache-on-fast-4g",
+      "approach": "sdk",
+      "query": "complex",
+      "cache": "on",
+      "device": "fast-4g",
+      "analysisId": "93339988",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339988",
+      "triggeredAt": "2026-12-09T14:24:27.254Z",
+      "finishedAt": "2026-12-09T14:25:35.773Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 35.6,
+        "tcpMs": 43.699999999999996,
+        "sslMs": 56.599999999999994,
+        "ttfbMs": 299.3,
+        "downloadMs": 3.1999999999999886,
+        "totalMs": 440.2,
+        "transferBytes": 2981,
+        "resourceBytes": 29570
+      }
+    },
+    {
+      "round": 3,
+      "orderIndex": 6,
+      "pageId": "796078",
+      "name": "direct-simple-cache-off-fast-4g",
+      "approach": "direct",
+      "query": "simple",
+      "cache": "off",
+      "device": "fast-4g",
+      "analysisId": "93339989",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339989",
+      "triggeredAt": "2026-12-09T14:24:27.664Z",
+      "finishedAt": "2026-12-09T14:25:36.182Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 45.4,
+        "tcpMs": 42.8,
+        "sslMs": 55.39999999999999,
+        "ttfbMs": 604.5,
+        "downloadMs": 0.599999999999909,
+        "totalMs": 750.3,
+        "transferBytes": 503,
+        "resourceBytes": 286
+      }
+    },
+    {
+      "round": 3,
+      "orderIndex": 7,
+      "pageId": "796079",
+      "name": "sdk-simple-cache-off-fast-4g",
+      "approach": "sdk",
+      "query": "simple",
+      "cache": "off",
+      "device": "fast-4g",
+      "analysisId": "93339990",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339990",
+      "triggeredAt": "2026-12-09T14:24:28.177Z",
+      "finishedAt": "2026-12-09T14:25:36.592Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 35.7,
+        "tcpMs": 43.300000000000004,
+        "sslMs": 55.5,
+        "ttfbMs": 1095.6,
+        "downloadMs": 0.7000000000000455,
+        "totalMs": 1235.2,
+        "transferBytes": 495,
+        "resourceBytes": 282
+      }
+    },
+    {
+      "round": 3,
+      "orderIndex": 8,
+      "pageId": "796007",
+      "name": "direct-simple-cache-off-throttling-off",
+      "approach": "direct",
+      "query": "simple",
+      "cache": "off",
+      "device": "baseline",
+      "analysisId": "93339991",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339991",
+      "triggeredAt": "2026-12-09T14:24:28.586Z",
+      "finishedAt": "2026-12-09T14:25:37.003Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": null,
+        "tcpMs": 11.700000000000001,
+        "sslMs": 11.700000000000001,
+        "ttfbMs": 572.3000000000001,
+        "downloadMs": 1.7999999999999545,
+        "totalMs": 591.9,
+        "transferBytes": 503,
+        "resourceBytes": 285
+      }
+    },
+    {
+      "round": 3,
+      "orderIndex": 9,
+      "pageId": "796080",
+      "name": "direct-complex-cache-off-fast-4g",
+      "approach": "direct",
+      "query": "complex",
+      "cache": "off",
+      "device": "fast-4g",
+      "analysisId": "93339992",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339992",
+      "triggeredAt": "2026-12-09T14:24:29.098Z",
+      "finishedAt": "2026-12-09T14:25:37.424Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 28.1,
+        "tcpMs": 42.39999999999999,
+        "sslMs": 55.5,
+        "ttfbMs": 615.5,
+        "downloadMs": 3,
+        "totalMs": 750.6,
+        "transferBytes": 2982,
+        "resourceBytes": 29574
+      }
+    },
+    {
+      "round": 3,
+      "orderIndex": 10,
+      "pageId": "796014",
+      "name": "sdk-complex-cache-on-throttling-off",
+      "approach": "sdk",
+      "query": "complex",
+      "cache": "on",
+      "device": "baseline",
+      "analysisId": "93339993",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339993",
+      "triggeredAt": "2026-12-09T14:24:29.508Z",
+      "finishedAt": "2026-12-09T14:25:37.823Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": null,
+        "tcpMs": 10.200000000000001,
+        "sslMs": 10.200000000000001,
+        "ttfbMs": 263.9,
+        "downloadMs": 0.8000000000000114,
+        "totalMs": 282,
+        "transferBytes": 2981,
+        "resourceBytes": 29571
+      }
+    },
+    {
+      "round": 3,
+      "orderIndex": 11,
+      "pageId": "796017",
+      "name": "direct-complex-cache-off-slow-3g",
+      "approach": "direct",
+      "query": "complex",
+      "cache": "off",
+      "device": "slow-3g",
+      "analysisId": "93339994",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339994",
+      "triggeredAt": "2026-12-09T14:24:29.917Z",
+      "finishedAt": "2026-12-09T14:25:38.259Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 404.70000000000005,
+        "tcpMs": 406.6,
+        "sslMs": 564.0999999999999,
+        "ttfbMs": 1064.5000000000002,
+        "downloadMs": 60.5,
+        "totalMs": 2502.8,
+        "transferBytes": 2953,
+        "resourceBytes": 29573
+      }
+    },
+    {
+      "round": 3,
+      "orderIndex": 12,
+      "pageId": "796016",
+      "name": "direct-simple-cache-on-slow-3g",
+      "approach": "direct",
+      "query": "simple",
+      "cache": "on",
+      "device": "slow-3g",
+      "analysisId": "93339995",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339995",
+      "triggeredAt": "2026-12-09T14:24:30.319Z",
+      "finishedAt": "2026-12-09T14:25:38.743Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 403.1,
+        "tcpMs": 405.40000000000003,
+        "sslMs": 564,
+        "ttfbMs": 686.2,
+        "downloadMs": 11.400000000000091,
+        "totalMs": 2071.3,
+        "transferBytes": 496,
+        "resourceBytes": 284
+      }
+    },
+    {
+      "round": 3,
+      "orderIndex": 13,
+      "pageId": "796013",
+      "name": "sdk-complex-cache-off-throttling-off",
+      "approach": "sdk",
+      "query": "complex",
+      "cache": "off",
+      "device": "baseline",
+      "analysisId": "93339996",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339996",
+      "triggeredAt": "2026-12-09T14:24:30.736Z",
+      "finishedAt": "2026-12-09T14:25:39.153Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 2.2,
+        "tcpMs": 4.2,
+        "sslMs": 10.499999999999998,
+        "ttfbMs": 655,
+        "downloadMs": 0.7000000000000455,
+        "totalMs": 672.6,
+        "transferBytes": 2979,
+        "resourceBytes": 29572
+      }
+    },
+    {
+      "round": 3,
+      "orderIndex": 14,
+      "pageId": "796083",
+      "name": "direct-simple-cache-on-fast-4g",
+      "approach": "direct",
+      "query": "simple",
+      "cache": "on",
+      "device": "fast-4g",
+      "analysisId": "93339997",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339997",
+      "triggeredAt": "2026-12-09T14:24:31.146Z",
+      "finishedAt": "2026-12-09T14:25:39.562Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 44.6,
+        "tcpMs": 42.00000000000001,
+        "sslMs": 53.19999999999999,
+        "ttfbMs": 303.8,
+        "downloadMs": 0.5,
+        "totalMs": 445.5,
+        "transferBytes": 495,
+        "resourceBytes": 284
+      }
+    },
+    {
+      "round": 3,
+      "orderIndex": 15,
+      "pageId": "796022",
+      "name": "sdk-complex-cache-on-slow-3g",
+      "approach": "sdk",
+      "query": "complex",
+      "cache": "on",
+      "device": "slow-3g",
+      "analysisId": "93339998",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339998",
+      "triggeredAt": "2026-12-09T14:24:31.557Z",
+      "finishedAt": "2026-12-09T14:26:07.930Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 406.90000000000003,
+        "tcpMs": 406.09999999999997,
+        "sslMs": 564.3000000000001,
+        "ttfbMs": 656.5999999999999,
+        "downloadMs": 61.399999999999864,
+        "totalMs": 2097.2,
+        "transferBytes": 2980,
+        "resourceBytes": 29571
+      }
+    },
+    {
+      "round": 3,
+      "orderIndex": 16,
+      "pageId": "796009",
+      "name": "direct-complex-cache-off-throttling-off",
+      "approach": "direct",
+      "query": "complex",
+      "cache": "off",
+      "device": "baseline",
+      "analysisId": "93339999",
+      "resultUrl": "https://www.debugbear.com/viewResult/93339999",
+      "triggeredAt": "2026-12-09T14:24:32.067Z",
+      "finishedAt": "2026-12-09T14:26:08.441Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": null,
+        "tcpMs": 1.5999999999999996,
+        "sslMs": 16.5,
+        "ttfbMs": 595.1,
+        "downloadMs": 1.099999999999909,
+        "totalMs": 617.8,
+        "transferBytes": 2983,
+        "resourceBytes": 29574
+      }
+    },
+    {
+      "round": 3,
+      "orderIndex": 17,
+      "pageId": "796021",
+      "name": "sdk-complex-cache-off-slow-3g",
+      "approach": "sdk",
+      "query": "complex",
+      "cache": "off",
+      "device": "slow-3g",
+      "analysisId": "93340000",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340000",
+      "triggeredAt": "2026-12-09T14:24:32.447Z",
+      "finishedAt": "2026-12-09T14:26:08.875Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 403.5,
+        "tcpMs": 405.9,
+        "sslMs": 574.3000000000001,
+        "ttfbMs": 1041.6000000000001,
+        "downloadMs": 61,
+        "totalMs": 2488.8,
+        "transferBytes": 2969,
+        "resourceBytes": 29572
+      }
+    },
+    {
+      "round": 3,
+      "orderIndex": 18,
+      "pageId": "796010",
+      "name": "sdk-simple-cache-on-throttling-off",
+      "approach": "sdk",
+      "query": "simple",
+      "cache": "on",
+      "device": "baseline",
+      "analysisId": "93340001",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340001",
+      "triggeredAt": "2026-12-09T14:24:32.887Z",
+      "finishedAt": "2026-12-09T14:26:09.302Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 0.09999999999999964,
+        "tcpMs": 3.8000000000000007,
+        "sslMs": 11.1,
+        "ttfbMs": 258.6,
+        "downloadMs": 0.5999999999999659,
+        "totalMs": 280.2,
+        "transferBytes": 496,
+        "resourceBytes": 282
+      }
+    },
+    {
+      "round": 3,
+      "orderIndex": 19,
+      "pageId": "796082",
+      "name": "sdk-simple-cache-on-fast-4g",
+      "approach": "sdk",
+      "query": "simple",
+      "cache": "on",
+      "device": "fast-4g",
+      "analysisId": "93340002",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340002",
+      "triggeredAt": "2026-12-09T14:24:33.308Z",
+      "finishedAt": "2026-12-09T14:26:09.772Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 36.9,
+        "tcpMs": 42.300000000000004,
+        "sslMs": 52.79999999999998,
+        "ttfbMs": 303.59999999999997,
+        "downloadMs": 0.8000000000000114,
+        "totalMs": 437.7,
+        "transferBytes": 496,
+        "resourceBytes": 282
+      }
+    },
+    {
+      "round": 3,
+      "orderIndex": 20,
+      "pageId": "796000",
+      "name": "direct-complex-cache-off-slow-4g",
+      "approach": "direct",
+      "query": "complex",
+      "cache": "off",
+      "device": "slow-4g",
+      "analysisId": "93340003",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340003",
+      "triggeredAt": "2026-12-09T14:24:33.808Z",
+      "finishedAt": "2026-12-09T14:26:10.193Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 149,
+        "tcpMs": 153.89999999999998,
+        "sslMs": 196.5,
+        "ttfbMs": 740.7,
+        "downloadMs": 15.200000000000045,
+        "totalMs": 1256.9,
+        "transferBytes": 2983,
+        "resourceBytes": 29574
+      }
+    },
+    {
+      "round": 3,
+      "orderIndex": 21,
+      "pageId": "796001",
+      "name": "sdk-simple-cache-off-slow-4g",
+      "approach": "sdk",
+      "query": "simple",
+      "cache": "off",
+      "device": "slow-4g",
+      "analysisId": "93340004",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340004",
+      "triggeredAt": "2026-12-09T14:24:34.217Z",
+      "finishedAt": "2026-12-09T14:26:10.693Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 150.9,
+        "tcpMs": 152.79999999999998,
+        "sslMs": 195.3,
+        "ttfbMs": 696.0999999999999,
+        "downloadMs": 10.200000000000045,
+        "totalMs": 1206.8,
+        "transferBytes": 494,
+        "resourceBytes": 282
+      }
+    },
+    {
+      "round": 3,
+      "orderIndex": 22,
+      "pageId": "795998",
+      "name": "direct-simple-cache-on-slow-4g",
+      "approach": "direct",
+      "query": "simple",
+      "cache": "on",
+      "device": "slow-4g",
+      "analysisId": "93340005",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340005",
+      "triggeredAt": "2026-12-09T14:24:34.732Z",
+      "finishedAt": "2026-12-09T14:26:11.205Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 145.9,
+        "tcpMs": 154.50000000000003,
+        "sslMs": 197.29999999999995,
+        "ttfbMs": 418.20000000000005,
+        "downloadMs": 3,
+        "totalMs": 920.6,
+        "transferBytes": 501,
+        "resourceBytes": 285
+      }
+    },
+    {
+      "round": 3,
+      "orderIndex": 23,
+      "pageId": "796011",
+      "name": "sdk-simple-cache-off-throttling-off",
+      "approach": "sdk",
+      "query": "simple",
+      "cache": "off",
+      "device": "baseline",
+      "analysisId": "93340006",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340006",
+      "triggeredAt": "2026-12-09T14:24:35.140Z",
+      "finishedAt": "2026-12-09T14:26:11.671Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": null,
+        "tcpMs": 4.2,
+        "sslMs": 10.799999999999999,
+        "ttfbMs": 605.3,
+        "downloadMs": 0.6000000000000227,
+        "totalMs": 623.1,
+        "transferBytes": 496,
+        "resourceBytes": 282
+      }
+    },
+    {
+      "round": 3,
+      "orderIndex": 24,
+      "pageId": "795999",
+      "name": "direct-complex-cache-on-slow-4g",
+      "approach": "direct",
+      "query": "complex",
+      "cache": "on",
+      "device": "slow-4g",
+      "analysisId": "93340007",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340007",
+      "triggeredAt": "2026-12-09T14:24:35.652Z",
+      "finishedAt": "2026-12-09T14:26:35.474Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 146.9,
+        "tcpMs": 153.3,
+        "sslMs": 195.89999999999998,
+        "ttfbMs": 601.5999999999999,
+        "downloadMs": 26.299999999999955,
+        "totalMs": 1126.1,
+        "transferBytes": 2982,
+        "resourceBytes": 29574
+      }
+    },
+    {
+      "round": 3,
+      "orderIndex": 25,
+      "pageId": "796008",
+      "name": "direct-complex-cache-on-throttling-off",
+      "approach": "direct",
+      "query": "complex",
+      "cache": "on",
+      "device": "baseline",
+      "analysisId": "93340008",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340008",
+      "triggeredAt": "2026-12-09T14:24:36.150Z",
+      "finishedAt": "2026-12-09T14:26:35.985Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 8.5,
+        "tcpMs": 4.5,
+        "sslMs": 10.599999999999998,
+        "ttfbMs": 289.8,
+        "downloadMs": 1.6000000000000227,
+        "totalMs": 316.3,
+        "transferBytes": 2955,
+        "resourceBytes": 29573
+      }
+    },
+    {
+      "round": 3,
+      "orderIndex": 26,
+      "pageId": "796002",
+      "name": "sdk-simple-cache-on-slow-4g",
+      "approach": "sdk",
+      "query": "simple",
+      "cache": "on",
+      "device": "slow-4g",
+      "analysisId": "93340009",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340009",
+      "triggeredAt": "2026-12-09T14:24:36.573Z",
+      "finishedAt": "2026-12-09T14:26:36.501Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 150.7,
+        "tcpMs": 153.90000000000003,
+        "sslMs": 197,
+        "ttfbMs": 432.29999999999995,
+        "downloadMs": 3,
+        "totalMs": 938.9,
+        "transferBytes": 495,
+        "resourceBytes": 280
+      }
+    },
+    {
+      "round": 3,
+      "orderIndex": 27,
+      "pageId": "796012",
+      "name": "direct-simple-cache-on-throttling-off",
+      "approach": "direct",
+      "query": "simple",
+      "cache": "on",
+      "device": "baseline",
+      "analysisId": "93340010",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340010",
+      "triggeredAt": "2026-12-09T14:24:37.085Z",
+      "finishedAt": "2026-12-09T14:26:37.009Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": null,
+        "tcpMs": 3.3000000000000003,
+        "sslMs": 12.1,
+        "ttfbMs": 277.29999999999995,
+        "downloadMs": 0.7000000000000455,
+        "totalMs": 295.6,
+        "transferBytes": 487,
+        "resourceBytes": 284
+      }
+    },
+    {
+      "round": 3,
+      "orderIndex": 28,
+      "pageId": "796084",
+      "name": "sdk-complex-cache-off-fast-4g",
+      "approach": "sdk",
+      "query": "complex",
+      "cache": "off",
+      "device": "fast-4g",
+      "analysisId": "93340011",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340011",
+      "triggeredAt": "2026-12-09T14:24:37.598Z",
+      "finishedAt": "2026-12-09T14:26:37.429Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 35.3,
+        "tcpMs": 42.3,
+        "sslMs": 53.5,
+        "ttfbMs": 658.6999999999999,
+        "downloadMs": 2.900000000000091,
+        "totalMs": 793.7,
+        "transferBytes": 2980,
+        "resourceBytes": 29571
+      }
+    },
+    {
+      "round": 3,
+      "orderIndex": 29,
+      "pageId": "796081",
+      "name": "direct-complex-cache-on-fast-4g",
+      "approach": "direct",
+      "query": "complex",
+      "cache": "on",
+      "device": "fast-4g",
+      "analysisId": "93340012",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340012",
+      "triggeredAt": "2026-12-09T14:24:38.110Z",
+      "finishedAt": "2026-12-09T14:26:37.930Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 37,
+        "tcpMs": 43.00000000000001,
+        "sslMs": 56.099999999999994,
+        "ttfbMs": 278.7,
+        "downloadMs": 3,
+        "totalMs": 419.7,
+        "transferBytes": 2933,
+        "resourceBytes": 29573
+      }
+    },
+    {
+      "round": 3,
+      "orderIndex": 30,
+      "pageId": "796015",
+      "name": "direct-simple-cache-off-slow-3g",
+      "approach": "direct",
+      "query": "simple",
+      "cache": "off",
+      "device": "slow-3g",
+      "analysisId": "93340013",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340013",
+      "triggeredAt": "2026-12-09T14:24:38.621Z",
+      "finishedAt": "2026-12-09T14:26:38.341Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 402.4,
+        "tcpMs": 406.09999999999997,
+        "sslMs": 566.1000000000001,
+        "ttfbMs": 988.4000000000001,
+        "downloadMs": 9.599999999999909,
+        "totalMs": 2374.5,
+        "transferBytes": 502,
+        "resourceBytes": 285
+      }
+    },
+    {
+      "round": 3,
+      "orderIndex": 31,
+      "pageId": "796003",
+      "name": "sdk-complex-cache-off-slow-4g",
+      "approach": "sdk",
+      "query": "complex",
+      "cache": "off",
+      "device": "slow-4g",
+      "analysisId": "93340014",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340014",
+      "triggeredAt": "2026-12-09T14:24:39.133Z",
+      "finishedAt": "2026-12-09T14:26:38.774Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 150.1,
+        "tcpMs": 153.40000000000003,
+        "sslMs": 197.59999999999997,
+        "ttfbMs": 722.5999999999999,
+        "downloadMs": 15,
+        "totalMs": 1239.8,
+        "transferBytes": 2978,
+        "resourceBytes": 29572
+      }
+    },
+    {
+      "round": 4,
+      "orderIndex": 0,
+      "pageId": "796001",
+      "name": "sdk-simple-cache-off-slow-4g",
+      "approach": "sdk",
+      "query": "simple",
+      "cache": "off",
+      "device": "slow-4g",
+      "analysisId": "93340490",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340490",
+      "triggeredAt": "2026-12-09T14:26:54.034Z",
+      "finishedAt": "2026-12-09T14:28:03.634Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 146.60000000000002,
+        "tcpMs": 153.8,
+        "sslMs": 198,
+        "ttfbMs": 727.4,
+        "downloadMs": 2.5,
+        "totalMs": 1232.5,
+        "transferBytes": 488,
+        "resourceBytes": 283
+      }
+    },
+    {
+      "round": 4,
+      "orderIndex": 1,
+      "pageId": "796018",
+      "name": "direct-complex-cache-on-slow-3g",
+      "approach": "direct",
+      "query": "complex",
+      "cache": "on",
+      "device": "slow-3g",
+      "analysisId": "93340491",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340491",
+      "triggeredAt": "2026-12-09T14:26:54.521Z",
+      "finishedAt": "2026-12-09T14:28:04.031Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 399.90000000000003,
+        "tcpMs": 405.59999999999997,
+        "sslMs": 565.5000000000001,
+        "ttfbMs": 671.0999999999999,
+        "downloadMs": 60,
+        "totalMs": 2106,
+        "transferBytes": 2984,
+        "resourceBytes": 29574
+      }
+    },
+    {
+      "round": 4,
+      "orderIndex": 2,
+      "pageId": "796019",
+      "name": "sdk-simple-cache-on-slow-3g",
+      "approach": "sdk",
+      "query": "simple",
+      "cache": "on",
+      "device": "slow-3g",
+      "analysisId": "93340492",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340492",
+      "triggeredAt": "2026-12-09T14:26:54.907Z",
+      "finishedAt": "2026-12-09T14:28:04.472Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 429.6,
+        "tcpMs": 407.29999999999995,
+        "sslMs": 607.6000000000001,
+        "ttfbMs": 687.1999999999998,
+        "downloadMs": 11.599999999999909,
+        "totalMs": 2148.2,
+        "transferBytes": 494,
+        "resourceBytes": 281
+      }
+    },
+    {
+      "round": 4,
+      "orderIndex": 3,
+      "pageId": "796012",
+      "name": "direct-simple-cache-on-throttling-off",
+      "approach": "direct",
+      "query": "simple",
+      "cache": "on",
+      "device": "baseline",
+      "analysisId": "93340493",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340493",
+      "triggeredAt": "2026-12-09T14:26:55.338Z",
+      "finishedAt": "2026-12-09T14:28:04.854Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 5.8,
+        "tcpMs": 4.8999999999999995,
+        "sslMs": 16.6,
+        "ttfbMs": 316.59999999999997,
+        "downloadMs": 1.5,
+        "totalMs": 345.4,
+        "transferBytes": 502,
+        "resourceBytes": 285
+      }
+    },
+    {
+      "round": 4,
+      "orderIndex": 4,
+      "pageId": "795999",
+      "name": "direct-complex-cache-on-slow-4g",
+      "approach": "direct",
+      "query": "complex",
+      "cache": "on",
+      "device": "slow-4g",
+      "analysisId": "93340494",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340494",
+      "triggeredAt": "2026-12-09T14:26:55.851Z",
+      "finishedAt": "2026-12-09T14:28:05.374Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 143.7,
+        "tcpMs": 154.00000000000003,
+        "sslMs": 198.2,
+        "ttfbMs": 429.49999999999994,
+        "downloadMs": 15.400000000000091,
+        "totalMs": 944.2,
+        "transferBytes": 2982,
+        "resourceBytes": 29574
+      }
+    },
+    {
+      "round": 4,
+      "orderIndex": 5,
+      "pageId": "796004",
+      "name": "sdk-complex-cache-on-slow-4g",
+      "approach": "sdk",
+      "query": "complex",
+      "cache": "on",
+      "device": "slow-4g",
+      "analysisId": "93340495",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340495",
+      "triggeredAt": "2026-12-09T14:26:56.262Z",
+      "finishedAt": "2026-12-09T14:28:05.885Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 147.5,
+        "tcpMs": 154.3,
+        "sslMs": 206.70000000000005,
+        "ttfbMs": 661.5,
+        "downloadMs": 15.399999999999864,
+        "totalMs": 1189.1,
+        "transferBytes": 2990,
+        "resourceBytes": 29570
+      }
+    },
+    {
+      "round": 4,
+      "orderIndex": 6,
+      "pageId": "796083",
+      "name": "direct-simple-cache-on-fast-4g",
+      "approach": "direct",
+      "query": "simple",
+      "cache": "on",
+      "device": "fast-4g",
+      "analysisId": "93340496",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340496",
+      "triggeredAt": "2026-12-09T14:26:56.775Z",
+      "finishedAt": "2026-12-09T14:28:06.296Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 35.5,
+        "tcpMs": 42.599999999999994,
+        "sslMs": 55.5,
+        "ttfbMs": 294.79999999999995,
+        "downloadMs": 0.8000000000000114,
+        "totalMs": 433.2,
+        "transferBytes": 495,
+        "resourceBytes": 284
+      }
+    },
+    {
+      "round": 4,
+      "orderIndex": 7,
+      "pageId": "796085",
+      "name": "sdk-complex-cache-on-fast-4g",
+      "approach": "sdk",
+      "query": "complex",
+      "cache": "on",
+      "device": "fast-4g",
+      "analysisId": "93340497",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340497",
+      "triggeredAt": "2026-12-09T14:26:57.183Z",
+      "finishedAt": "2026-12-09T14:28:06.810Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 35.8,
+        "tcpMs": 42.4,
+        "sslMs": 54.8,
+        "ttfbMs": 290,
+        "downloadMs": 3.3999999999999773,
+        "totalMs": 431,
+        "transferBytes": 2981,
+        "resourceBytes": 29571
+      }
+    },
+    {
+      "round": 4,
+      "orderIndex": 8,
+      "pageId": "796022",
+      "name": "sdk-complex-cache-on-slow-3g",
+      "approach": "sdk",
+      "query": "complex",
+      "cache": "on",
+      "device": "slow-3g",
+      "analysisId": "93340498",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340498",
+      "triggeredAt": "2026-12-09T14:26:57.805Z",
+      "finishedAt": "2026-12-09T14:28:08.146Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 401.9,
+        "tcpMs": 405.09999999999997,
+        "sslMs": 565.8,
+        "ttfbMs": 691.4000000000001,
+        "downloadMs": 61.40000000000009,
+        "totalMs": 2127.9,
+        "transferBytes": 2989,
+        "resourceBytes": 29570
+      }
+    },
+    {
+      "round": 4,
+      "orderIndex": 9,
+      "pageId": "796003",
+      "name": "sdk-complex-cache-off-slow-4g",
+      "approach": "sdk",
+      "query": "complex",
+      "cache": "off",
+      "device": "slow-4g",
+      "analysisId": "93340499",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340499",
+      "triggeredAt": "2026-12-09T14:26:58.308Z",
+      "finishedAt": "2026-12-09T14:28:38.530Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 145.5,
+        "tcpMs": 153.29999999999998,
+        "sslMs": 196.7,
+        "ttfbMs": 811.1,
+        "downloadMs": 15.299999999999955,
+        "totalMs": 1325.8,
+        "transferBytes": 2980,
+        "resourceBytes": 29571
+      }
+    },
+    {
+      "round": 4,
+      "orderIndex": 10,
+      "pageId": "796014",
+      "name": "sdk-complex-cache-on-throttling-off",
+      "approach": "sdk",
+      "query": "complex",
+      "cache": "on",
+      "device": "baseline",
+      "analysisId": "93340500",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340500",
+      "triggeredAt": "2026-12-09T14:26:58.822Z",
+      "finishedAt": "2026-12-09T14:28:38.937Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 2.1999999999999997,
+        "tcpMs": 4.500000000000001,
+        "sslMs": 10.399999999999999,
+        "ttfbMs": 260.2,
+        "downloadMs": 0.9000000000000341,
+        "totalMs": 279.8,
+        "transferBytes": 2982,
+        "resourceBytes": 29571
+      }
+    },
+    {
+      "round": 4,
+      "orderIndex": 11,
+      "pageId": "796013",
+      "name": "sdk-complex-cache-off-throttling-off",
+      "approach": "sdk",
+      "query": "complex",
+      "cache": "off",
+      "device": "baseline",
+      "analysisId": "93340501",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340501",
+      "triggeredAt": "2026-12-09T14:26:59.230Z",
+      "finishedAt": "2026-12-09T14:28:39.364Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 3.5,
+        "tcpMs": 4.6,
+        "sslMs": 12.1,
+        "ttfbMs": 671.1999999999999,
+        "downloadMs": 0.8999999999999773,
+        "totalMs": 693.8,
+        "transferBytes": 2980,
+        "resourceBytes": 29571
+      }
+    },
+    {
+      "round": 4,
+      "orderIndex": 12,
+      "pageId": "796002",
+      "name": "sdk-simple-cache-on-slow-4g",
+      "approach": "sdk",
+      "query": "simple",
+      "cache": "on",
+      "device": "slow-4g",
+      "analysisId": "93340502",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340502",
+      "triggeredAt": "2026-12-09T14:26:59.642Z",
+      "finishedAt": "2026-12-09T14:28:40.225Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 145,
+        "tcpMs": 153.7,
+        "sslMs": 205.3,
+        "ttfbMs": 416.09999999999997,
+        "downloadMs": 2.400000000000091,
+        "totalMs": 925.2,
+        "transferBytes": 495,
+        "resourceBytes": 282
+      }
+    },
+    {
+      "round": 4,
+      "orderIndex": 13,
+      "pageId": "796015",
+      "name": "direct-simple-cache-off-slow-3g",
+      "approach": "direct",
+      "query": "simple",
+      "cache": "off",
+      "device": "slow-3g",
+      "analysisId": "93340503",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340503",
+      "triggeredAt": "2026-12-09T14:27:00.056Z",
+      "finishedAt": "2026-12-09T14:28:40.709Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 407.6,
+        "tcpMs": 406.8,
+        "sslMs": 566.8000000000001,
+        "ttfbMs": 982.8000000000002,
+        "downloadMs": 11.399999999999636,
+        "totalMs": 2378.2,
+        "transferBytes": 504,
+        "resourceBytes": 285
+      }
+    },
+    {
+      "round": 4,
+      "orderIndex": 14,
+      "pageId": "796009",
+      "name": "direct-complex-cache-off-throttling-off",
+      "approach": "direct",
+      "query": "complex",
+      "cache": "off",
+      "device": "baseline",
+      "analysisId": "93340504",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340504",
+      "triggeredAt": "2026-12-09T14:27:00.563Z",
+      "finishedAt": "2026-12-09T14:28:41.111Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 4.3,
+        "tcpMs": 4.2,
+        "sslMs": 12,
+        "ttfbMs": 877.4,
+        "downloadMs": 1,
+        "totalMs": 898.9,
+        "transferBytes": 2985,
+        "resourceBytes": 29574
+      }
+    },
+    {
+      "round": 4,
+      "orderIndex": 15,
+      "pageId": "796007",
+      "name": "direct-simple-cache-off-throttling-off",
+      "approach": "direct",
+      "query": "simple",
+      "cache": "off",
+      "device": "baseline",
+      "analysisId": "93340505",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340505",
+      "triggeredAt": "2026-12-09T14:27:01.006Z",
+      "finishedAt": "2026-12-09T14:28:41.641Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 1,
+        "tcpMs": 4.2,
+        "sslMs": 9.600000000000001,
+        "ttfbMs": 676.9000000000001,
+        "downloadMs": 0.5,
+        "totalMs": 694.2,
+        "transferBytes": 495,
+        "resourceBytes": 285
+      }
+    },
+    {
+      "round": 4,
+      "orderIndex": 16,
+      "pageId": "795998",
+      "name": "direct-simple-cache-on-slow-4g",
+      "approach": "direct",
+      "query": "simple",
+      "cache": "on",
+      "device": "slow-4g",
+      "analysisId": "93340506",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340506",
+      "triggeredAt": "2026-12-09T14:27:01.483Z",
+      "finishedAt": "2026-12-09T14:28:42.136Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 145.20000000000002,
+        "tcpMs": 153.7,
+        "sslMs": 197.39999999999998,
+        "ttfbMs": 421.70000000000005,
+        "downloadMs": 2.2999999999999545,
+        "totalMs": 922.9,
+        "transferBytes": 486,
+        "resourceBytes": 284
+      }
+    },
+    {
+      "round": 4,
+      "orderIndex": 17,
+      "pageId": "796010",
+      "name": "sdk-simple-cache-on-throttling-off",
+      "approach": "sdk",
+      "query": "simple",
+      "cache": "on",
+      "device": "baseline",
+      "analysisId": "93340507",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340507",
+      "triggeredAt": "2026-12-09T14:27:01.917Z",
+      "finishedAt": "2026-12-09T14:28:42.565Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 0.7,
+        "tcpMs": 5.199999999999999,
+        "sslMs": 12.000000000000002,
+        "ttfbMs": 325.4,
+        "downloadMs": 1.3000000000000114,
+        "totalMs": 346.3,
+        "transferBytes": 485,
+        "resourceBytes": 281
+      }
+    },
+    {
+      "round": 4,
+      "orderIndex": 18,
+      "pageId": "795997",
+      "name": "direct-simple-cache-off-slow-4g",
+      "approach": "direct",
+      "query": "simple",
+      "cache": "off",
+      "device": "slow-4g",
+      "analysisId": "93340508",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340508",
+      "triggeredAt": "2026-12-09T14:27:02.406Z",
+      "finishedAt": "2026-12-09T14:28:43.064Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 148.7,
+        "tcpMs": 153.3,
+        "sslMs": 196.2,
+        "ttfbMs": 774.5999999999999,
+        "downloadMs": 2.5,
+        "totalMs": 1276.8,
+        "transferBytes": 503,
+        "resourceBytes": 285
+      }
+    },
+    {
+      "round": 4,
+      "orderIndex": 19,
+      "pageId": "796011",
+      "name": "sdk-simple-cache-off-throttling-off",
+      "approach": "sdk",
+      "query": "simple",
+      "cache": "off",
+      "device": "baseline",
+      "analysisId": "93340509",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340509",
+      "triggeredAt": "2026-12-09T14:27:02.815Z",
+      "finishedAt": "2026-12-09T14:28:43.500Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": null,
+        "tcpMs": 1.4,
+        "sslMs": 11.4,
+        "ttfbMs": 545.5,
+        "downloadMs": 0.7000000000000455,
+        "totalMs": 560.7,
+        "transferBytes": 494,
+        "resourceBytes": 282
+      }
+    },
+    {
+      "round": 4,
+      "orderIndex": 20,
+      "pageId": "796080",
+      "name": "direct-complex-cache-off-fast-4g",
+      "approach": "direct",
+      "query": "complex",
+      "cache": "off",
+      "device": "fast-4g",
+      "analysisId": "93340510",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340510",
+      "triggeredAt": "2026-12-09T14:27:03.326Z",
+      "finishedAt": "2026-12-09T14:28:43.930Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 36,
+        "tcpMs": 43.099999999999994,
+        "sslMs": 57.3,
+        "ttfbMs": 744.3,
+        "downloadMs": 2.8999999999999773,
+        "totalMs": 885.8,
+        "transferBytes": 2945,
+        "resourceBytes": 29573
+      }
+    },
+    {
+      "round": 4,
+      "orderIndex": 21,
+      "pageId": "796000",
+      "name": "direct-complex-cache-off-slow-4g",
+      "approach": "direct",
+      "query": "complex",
+      "cache": "off",
+      "device": "slow-4g",
+      "analysisId": "93340511",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340511",
+      "triggeredAt": "2026-12-09T14:27:03.730Z",
+      "finishedAt": "2026-12-09T14:28:44.370Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 146.89999999999998,
+        "tcpMs": 153.2,
+        "sslMs": 197.10000000000002,
+        "ttfbMs": 826.1,
+        "downloadMs": 15.099999999999909,
+        "totalMs": 1340.8,
+        "transferBytes": 2965,
+        "resourceBytes": 29575
+      }
+    },
+    {
+      "round": 4,
+      "orderIndex": 22,
+      "pageId": "796008",
+      "name": "direct-complex-cache-on-throttling-off",
+      "approach": "direct",
+      "query": "complex",
+      "cache": "on",
+      "device": "baseline",
+      "analysisId": "93340512",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340512",
+      "triggeredAt": "2026-12-09T14:27:04.249Z",
+      "finishedAt": "2026-12-09T14:28:44.805Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 1.6,
+        "tcpMs": 6,
+        "sslMs": 12.600000000000001,
+        "ttfbMs": 271.2,
+        "downloadMs": 1.1999999999999886,
+        "totalMs": 295,
+        "transferBytes": 2982,
+        "resourceBytes": 29574
+      }
+    },
+    {
+      "round": 4,
+      "orderIndex": 23,
+      "pageId": "796078",
+      "name": "direct-simple-cache-off-fast-4g",
+      "approach": "direct",
+      "query": "simple",
+      "cache": "off",
+      "device": "fast-4g",
+      "analysisId": "93340513",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340513",
+      "triggeredAt": "2026-12-09T14:27:04.656Z",
+      "finishedAt": "2026-12-09T14:29:10.306Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 40.099999999999994,
+        "tcpMs": 42.10000000000001,
+        "sslMs": 53,
+        "ttfbMs": 703.6,
+        "downloadMs": 0.6000000000000227,
+        "totalMs": 840.7,
+        "transferBytes": 504,
+        "resourceBytes": 285
+      }
+    },
+    {
+      "round": 4,
+      "orderIndex": 24,
+      "pageId": "796081",
+      "name": "direct-complex-cache-on-fast-4g",
+      "approach": "direct",
+      "query": "complex",
+      "cache": "on",
+      "device": "fast-4g",
+      "analysisId": "93340514",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340514",
+      "triggeredAt": "2026-12-09T14:27:05.066Z",
+      "finishedAt": "2026-12-09T14:29:10.813Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 34.1,
+        "tcpMs": 42.699999999999996,
+        "sslMs": 54.099999999999994,
+        "ttfbMs": 330.1,
+        "downloadMs": 2.3999999999999773,
+        "totalMs": 465.2,
+        "transferBytes": 2984,
+        "resourceBytes": 29574
+      }
+    },
+    {
+      "round": 4,
+      "orderIndex": 25,
+      "pageId": "796079",
+      "name": "sdk-simple-cache-off-fast-4g",
+      "approach": "sdk",
+      "query": "simple",
+      "cache": "off",
+      "device": "fast-4g",
+      "analysisId": "93340515",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340515",
+      "triggeredAt": "2026-12-09T14:27:05.476Z",
+      "finishedAt": "2026-12-09T14:29:11.221Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 36.3,
+        "tcpMs": 42.400000000000006,
+        "sslMs": 54.29999999999998,
+        "ttfbMs": 664.7,
+        "downloadMs": 0.7000000000000455,
+        "totalMs": 800.6,
+        "transferBytes": 492,
+        "resourceBytes": 283
+      }
+    },
+    {
+      "round": 4,
+      "orderIndex": 26,
+      "pageId": "796017",
+      "name": "direct-complex-cache-off-slow-3g",
+      "approach": "direct",
+      "query": "complex",
+      "cache": "off",
+      "device": "slow-3g",
+      "analysisId": "93340516",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340516",
+      "triggeredAt": "2026-12-09T14:27:05.844Z",
+      "finishedAt": "2026-12-09T14:29:11.734Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 403,
+        "tcpMs": 405.9,
+        "sslMs": 565.0000000000001,
+        "ttfbMs": 1077,
+        "downloadMs": 60.79999999999973,
+        "totalMs": 2512.7,
+        "transferBytes": 2964,
+        "resourceBytes": 29575
+      }
+    },
+    {
+      "round": 4,
+      "orderIndex": 27,
+      "pageId": "796082",
+      "name": "sdk-simple-cache-on-fast-4g",
+      "approach": "sdk",
+      "query": "simple",
+      "cache": "on",
+      "device": "fast-4g",
+      "analysisId": "93340525",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340525",
+      "triggeredAt": "2026-12-09T14:27:06.822Z",
+      "finishedAt": "2026-12-09T14:29:12.143Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 36.2,
+        "tcpMs": 42.7,
+        "sslMs": 55,
+        "ttfbMs": 331.8,
+        "downloadMs": 0.8000000000000114,
+        "totalMs": 468.1,
+        "transferBytes": 494,
+        "resourceBytes": 281
+      }
+    },
+    {
+      "round": 4,
+      "orderIndex": 28,
+      "pageId": "796084",
+      "name": "sdk-complex-cache-off-fast-4g",
+      "approach": "sdk",
+      "query": "complex",
+      "cache": "off",
+      "device": "fast-4g",
+      "analysisId": "93340526",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340526",
+      "triggeredAt": "2026-12-09T14:27:07.320Z",
+      "finishedAt": "2026-12-09T14:29:12.560Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 37.300000000000004,
+        "tcpMs": 42.3,
+        "sslMs": 53.80000000000001,
+        "ttfbMs": 739.4000000000001,
+        "downloadMs": 3.7999999999999545,
+        "totalMs": 878,
+        "transferBytes": 2971,
+        "resourceBytes": 29571
+      }
+    },
+    {
+      "round": 4,
+      "orderIndex": 29,
+      "pageId": "796021",
+      "name": "sdk-complex-cache-off-slow-3g",
+      "approach": "sdk",
+      "query": "complex",
+      "cache": "off",
+      "device": "slow-3g",
+      "analysisId": "93340527",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340527",
+      "triggeredAt": "2026-12-09T14:27:07.729Z",
+      "finishedAt": "2026-12-09T14:29:12.963Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 415.20000000000005,
+        "tcpMs": 406.19999999999993,
+        "sslMs": 564.5,
+        "ttfbMs": 1429.0000000000002,
+        "downloadMs": 59.899999999999636,
+        "totalMs": 2876.7,
+        "transferBytes": 2981,
+        "resourceBytes": 29571
+      }
+    },
+    {
+      "round": 4,
+      "orderIndex": 30,
+      "pageId": "796020",
+      "name": "sdk-simple-cache-off-slow-3g",
+      "approach": "sdk",
+      "query": "simple",
+      "cache": "off",
+      "device": "slow-3g",
+      "analysisId": "93340528",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340528",
+      "triggeredAt": "2026-12-09T14:27:08.132Z",
+      "finishedAt": "2026-12-09T14:29:13.474Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 403,
+        "tcpMs": 406.49999999999994,
+        "sslMs": 567,
+        "ttfbMs": 1018.6000000000001,
+        "downloadMs": 1,
+        "totalMs": 2397.9,
+        "transferBytes": 494,
+        "resourceBytes": 282
+      }
+    },
+    {
+      "round": 4,
+      "orderIndex": 31,
+      "pageId": "796016",
+      "name": "direct-simple-cache-on-slow-3g",
+      "approach": "direct",
+      "query": "simple",
+      "cache": "on",
+      "device": "slow-3g",
+      "analysisId": "93340529",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340529",
+      "triggeredAt": "2026-12-09T14:27:08.643Z",
+      "finishedAt": "2026-12-09T14:29:13.987Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 405.1,
+        "tcpMs": 405.40000000000003,
+        "sslMs": 568.5,
+        "ttfbMs": 664.8999999999999,
+        "downloadMs": 11.599999999999909,
+        "totalMs": 2056.7,
+        "transferBytes": 503,
+        "resourceBytes": 285
+      }
+    },
+    {
+      "round": 5,
+      "orderIndex": 0,
+      "pageId": "796078",
+      "name": "direct-simple-cache-off-fast-4g",
+      "approach": "direct",
+      "query": "simple",
+      "cache": "off",
+      "device": "fast-4g",
+      "analysisId": "93340539",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340539",
+      "triggeredAt": "2026-12-09T14:29:31.906Z",
+      "finishedAt": "2026-12-09T14:30:43.078Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 39.6,
+        "tcpMs": 43.300000000000004,
+        "sslMs": 55.7,
+        "ttfbMs": 1037.8999999999999,
+        "downloadMs": 1.6000000000001364,
+        "totalMs": 1181.9,
+        "transferBytes": 503,
+        "resourceBytes": 285
+      }
+    },
+    {
+      "round": 5,
+      "orderIndex": 1,
+      "pageId": "796008",
+      "name": "direct-complex-cache-on-throttling-off",
+      "approach": "direct",
+      "query": "complex",
+      "cache": "on",
+      "device": "baseline",
+      "analysisId": "93340540",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340540",
+      "triggeredAt": "2026-12-09T14:29:32.419Z",
+      "finishedAt": "2026-12-09T14:30:43.487Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": null,
+        "tcpMs": 2.4000000000000004,
+        "sslMs": 10.600000000000001,
+        "ttfbMs": 335,
+        "downloadMs": 0.6999999999999886,
+        "totalMs": 352,
+        "transferBytes": 2953,
+        "resourceBytes": 29573
+      }
+    },
+    {
+      "round": 5,
+      "orderIndex": 2,
+      "pageId": "796012",
+      "name": "direct-simple-cache-on-throttling-off",
+      "approach": "direct",
+      "query": "simple",
+      "cache": "on",
+      "device": "baseline",
+      "analysisId": "93340541",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340541",
+      "triggeredAt": "2026-12-09T14:29:32.932Z",
+      "finishedAt": "2026-12-09T14:30:43.884Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": null,
+        "tcpMs": 3.8000000000000003,
+        "sslMs": 11.299999999999999,
+        "ttfbMs": 284.3,
+        "downloadMs": 0.6999999999999886,
+        "totalMs": 303.2,
+        "transferBytes": 495,
+        "resourceBytes": 284
+      }
+    },
+    {
+      "round": 5,
+      "orderIndex": 3,
+      "pageId": "795998",
+      "name": "direct-simple-cache-on-slow-4g",
+      "approach": "direct",
+      "query": "simple",
+      "cache": "on",
+      "device": "slow-4g",
+      "analysisId": "93340542",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340542",
+      "triggeredAt": "2026-12-09T14:29:33.354Z",
+      "finishedAt": "2026-12-09T14:30:44.305Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 142.39999999999998,
+        "tcpMs": 154.40000000000003,
+        "sslMs": 197.5,
+        "ttfbMs": 392,
+        "downloadMs": 2.699999999999932,
+        "totalMs": 894.3,
+        "transferBytes": 487,
+        "resourceBytes": 284
+      }
+    },
+    {
+      "round": 5,
+      "orderIndex": 4,
+      "pageId": "796021",
+      "name": "sdk-complex-cache-off-slow-3g",
+      "approach": "sdk",
+      "query": "complex",
+      "cache": "off",
+      "device": "slow-3g",
+      "analysisId": "93340543",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340543",
+      "triggeredAt": "2026-12-09T14:29:33.758Z",
+      "finishedAt": "2026-12-09T14:30:44.715Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 400.2,
+        "tcpMs": 405.30000000000007,
+        "sslMs": 564.7,
+        "ttfbMs": 1068.7999999999997,
+        "downloadMs": 61.20000000000027,
+        "totalMs": 2503.9,
+        "transferBytes": 2980,
+        "resourceBytes": 29572
+      }
+    },
+    {
+      "round": 5,
+      "orderIndex": 5,
+      "pageId": "796003",
+      "name": "sdk-complex-cache-off-slow-4g",
+      "approach": "sdk",
+      "query": "complex",
+      "cache": "off",
+      "device": "slow-4g",
+      "analysisId": "93340544",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340544",
+      "triggeredAt": "2026-12-09T14:29:34.159Z",
+      "finishedAt": "2026-12-09T14:30:45.125Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 143.7,
+        "tcpMs": 152.9,
+        "sslMs": 197.39999999999998,
+        "ttfbMs": 805.5000000000001,
+        "downloadMs": 15.199999999999818,
+        "totalMs": 1320.1,
+        "transferBytes": 2978,
+        "resourceBytes": 29572
+      }
+    },
+    {
+      "round": 5,
+      "orderIndex": 6,
+      "pageId": "796000",
+      "name": "direct-complex-cache-off-slow-4g",
+      "approach": "direct",
+      "query": "complex",
+      "cache": "off",
+      "device": "slow-4g",
+      "analysisId": "93340545",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340545",
+      "triggeredAt": "2026-12-09T14:29:34.567Z",
+      "finishedAt": "2026-12-09T14:30:45.535Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 144,
+        "tcpMs": 153.7,
+        "sslMs": 198,
+        "ttfbMs": 785.6,
+        "downloadMs": 15.200000000000045,
+        "totalMs": 1301.7,
+        "transferBytes": 2954,
+        "resourceBytes": 29573
+      }
+    },
+    {
+      "round": 5,
+      "orderIndex": 7,
+      "pageId": "796083",
+      "name": "direct-simple-cache-on-fast-4g",
+      "approach": "direct",
+      "query": "simple",
+      "cache": "on",
+      "device": "fast-4g",
+      "analysisId": "93340546",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340546",
+      "triggeredAt": "2026-12-09T14:29:34.983Z",
+      "finishedAt": "2026-12-09T14:30:45.924Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 30.5,
+        "tcpMs": 44.50000000000001,
+        "sslMs": 56.29999999999998,
+        "ttfbMs": 328.1,
+        "downloadMs": 0.8999999999999773,
+        "totalMs": 465.7,
+        "transferBytes": 495,
+        "resourceBytes": 284
+      }
+    },
+    {
+      "round": 5,
+      "orderIndex": 8,
+      "pageId": "796001",
+      "name": "sdk-simple-cache-off-slow-4g",
+      "approach": "sdk",
+      "query": "simple",
+      "cache": "off",
+      "device": "slow-4g",
+      "analysisId": "93340547",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340547",
+      "triggeredAt": "2026-12-09T14:29:35.491Z",
+      "finishedAt": "2026-12-09T14:30:46.354Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 152.8,
+        "tcpMs": 152.8,
+        "sslMs": 196.7,
+        "ttfbMs": 736.5,
+        "downloadMs": 3.900000000000091,
+        "totalMs": 1243.9,
+        "transferBytes": 495,
+        "resourceBytes": 282
+      }
+    },
+    {
+      "round": 5,
+      "orderIndex": 9,
+      "pageId": "796010",
+      "name": "sdk-simple-cache-on-throttling-off",
+      "approach": "sdk",
+      "query": "simple",
+      "cache": "on",
+      "device": "baseline",
+      "analysisId": "93340548",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340548",
+      "triggeredAt": "2026-12-09T14:29:35.906Z",
+      "finishedAt": "2026-12-09T14:30:46.763Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": null,
+        "tcpMs": 4,
+        "sslMs": 10.899999999999999,
+        "ttfbMs": 270.2,
+        "downloadMs": 1.1000000000000227,
+        "totalMs": 288,
+        "transferBytes": 487,
+        "resourceBytes": 282
+      }
+    },
+    {
+      "round": 5,
+      "orderIndex": 10,
+      "pageId": "796004",
+      "name": "sdk-complex-cache-on-slow-4g",
+      "approach": "sdk",
+      "query": "complex",
+      "cache": "on",
+      "device": "slow-4g",
+      "analysisId": "93340549",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340549",
+      "triggeredAt": "2026-12-09T14:29:36.311Z",
+      "finishedAt": "2026-12-09T14:30:47.171Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 149.3,
+        "tcpMs": 152.89999999999998,
+        "sslMs": 196.70000000000005,
+        "ttfbMs": 510,
+        "downloadMs": 14.800000000000068,
+        "totalMs": 1025.4,
+        "transferBytes": 2979,
+        "resourceBytes": 29571
+      }
+    },
+    {
+      "round": 5,
+      "orderIndex": 11,
+      "pageId": "796079",
+      "name": "sdk-simple-cache-off-fast-4g",
+      "approach": "sdk",
+      "query": "simple",
+      "cache": "off",
+      "device": "fast-4g",
+      "analysisId": "93340550",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340550",
+      "triggeredAt": "2026-12-09T14:29:36.821Z",
+      "finishedAt": "2026-12-09T14:31:16.454Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 37,
+        "tcpMs": 42.599999999999994,
+        "sslMs": 55.500000000000014,
+        "ttfbMs": 617.9000000000001,
+        "downloadMs": 1,
+        "totalMs": 755.7,
+        "transferBytes": 494,
+        "resourceBytes": 283
+      }
+    },
+    {
+      "round": 5,
+      "orderIndex": 12,
+      "pageId": "795997",
+      "name": "direct-simple-cache-off-slow-4g",
+      "approach": "direct",
+      "query": "simple",
+      "cache": "off",
+      "device": "slow-4g",
+      "analysisId": "93340551",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340551",
+      "triggeredAt": "2026-12-09T14:29:37.235Z",
+      "finishedAt": "2026-12-09T14:31:16.965Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 145.6,
+        "tcpMs": 163.5,
+        "sslMs": 196.89999999999998,
+        "ttfbMs": 731.3000000000001,
+        "downloadMs": 4.2000000000000455,
+        "totalMs": 1244.9,
+        "transferBytes": 503,
+        "resourceBytes": 286
+      }
+    },
+    {
+      "round": 5,
+      "orderIndex": 13,
+      "pageId": "796085",
+      "name": "sdk-complex-cache-on-fast-4g",
+      "approach": "sdk",
+      "query": "complex",
+      "cache": "on",
+      "device": "fast-4g",
+      "analysisId": "93340552",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340552",
+      "triggeredAt": "2026-12-09T14:29:37.626Z",
+      "finishedAt": "2026-12-09T14:31:17.395Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 33.6,
+        "tcpMs": 43.1,
+        "sslMs": 55.89999999999999,
+        "ttfbMs": 291.1,
+        "downloadMs": 2.8000000000000114,
+        "totalMs": 428.6,
+        "transferBytes": 2990,
+        "resourceBytes": 29570
+      }
+    },
+    {
+      "round": 5,
+      "orderIndex": 14,
+      "pageId": "796019",
+      "name": "sdk-simple-cache-on-slow-3g",
+      "approach": "sdk",
+      "query": "simple",
+      "cache": "on",
+      "device": "slow-3g",
+      "analysisId": "93340553",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340553",
+      "triggeredAt": "2026-12-09T14:29:38.059Z",
+      "finishedAt": "2026-12-09T14:31:17.887Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 402,
+        "tcpMs": 405.50000000000006,
+        "sslMs": 563.8999999999999,
+        "ttfbMs": 666.7,
+        "downloadMs": 6.400000000000091,
+        "totalMs": 2046.7,
+        "transferBytes": 485,
+        "resourceBytes": 281
+      }
+    },
+    {
+      "round": 5,
+      "orderIndex": 15,
+      "pageId": "796022",
+      "name": "sdk-complex-cache-on-slow-3g",
+      "approach": "sdk",
+      "query": "complex",
+      "cache": "on",
+      "device": "slow-3g",
+      "analysisId": "93340554",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340554",
+      "triggeredAt": "2026-12-09T14:29:38.563Z",
+      "finishedAt": "2026-12-09T14:31:18.398Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 406.3,
+        "tcpMs": 404.99999999999994,
+        "sslMs": 562.6000000000001,
+        "ttfbMs": 714,
+        "downloadMs": 58.19999999999982,
+        "totalMs": 2148.1,
+        "transferBytes": 2981,
+        "resourceBytes": 29571
+      }
+    },
+    {
+      "round": 5,
+      "orderIndex": 16,
+      "pageId": "796017",
+      "name": "direct-complex-cache-off-slow-3g",
+      "approach": "direct",
+      "query": "complex",
+      "cache": "off",
+      "device": "slow-3g",
+      "analysisId": "93340555",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340555",
+      "triggeredAt": "2026-12-09T14:29:38.972Z",
+      "finishedAt": "2026-12-09T14:31:18.917Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 405.09999999999997,
+        "tcpMs": 405.40000000000003,
+        "sslMs": 563.6,
+        "ttfbMs": 1020.4999999999998,
+        "downloadMs": 59.30000000000018,
+        "totalMs": 2455.5,
+        "transferBytes": 2985,
+        "resourceBytes": 29574
+      }
+    },
+    {
+      "round": 5,
+      "orderIndex": 17,
+      "pageId": "796013",
+      "name": "sdk-complex-cache-off-throttling-off",
+      "approach": "sdk",
+      "query": "complex",
+      "cache": "off",
+      "device": "baseline",
+      "analysisId": "93340556",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340556",
+      "triggeredAt": "2026-12-09T14:29:39.350Z",
+      "finishedAt": "2026-12-09T14:31:19.422Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 105,
+        "tcpMs": 4.799999999999997,
+        "sslMs": 10.100000000000009,
+        "ttfbMs": 637.7,
+        "downloadMs": 1,
+        "totalMs": 760.6,
+        "transferBytes": 2980,
+        "resourceBytes": 29571
+      }
+    },
+    {
+      "round": 5,
+      "orderIndex": 18,
+      "pageId": "796018",
+      "name": "direct-complex-cache-on-slow-3g",
+      "approach": "direct",
+      "query": "complex",
+      "cache": "on",
+      "device": "slow-3g",
+      "analysisId": "93340557",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340557",
+      "triggeredAt": "2026-12-09T14:29:39.791Z",
+      "finishedAt": "2026-12-09T14:31:46.147Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 403.7,
+        "tcpMs": 406.2,
+        "sslMs": 564.0000000000001,
+        "ttfbMs": 666.3999999999999,
+        "downloadMs": 60.399999999999864,
+        "totalMs": 2102.7,
+        "transferBytes": 2982,
+        "resourceBytes": 29574
+      }
+    },
+    {
+      "round": 5,
+      "orderIndex": 19,
+      "pageId": "796014",
+      "name": "sdk-complex-cache-on-throttling-off",
+      "approach": "sdk",
+      "query": "complex",
+      "cache": "on",
+      "device": "baseline",
+      "analysisId": "93340558",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340558",
+      "triggeredAt": "2026-12-09T14:29:40.304Z",
+      "finishedAt": "2026-12-09T14:31:20.345Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 1.4,
+        "tcpMs": 4.2,
+        "sslMs": 14,
+        "ttfbMs": 321.90000000000003,
+        "downloadMs": 2.599999999999966,
+        "totalMs": 345.7,
+        "transferBytes": 2989,
+        "resourceBytes": 29570
+      }
+    },
+    {
+      "round": 5,
+      "orderIndex": 20,
+      "pageId": "796080",
+      "name": "direct-complex-cache-off-fast-4g",
+      "approach": "direct",
+      "query": "complex",
+      "cache": "off",
+      "device": "fast-4g",
+      "analysisId": "93340559",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340559",
+      "triggeredAt": "2026-12-09T14:29:41.020Z",
+      "finishedAt": "2026-12-09T14:31:20.753Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 35.1,
+        "tcpMs": 43.1,
+        "sslMs": 54.60000000000001,
+        "ttfbMs": 1235.9,
+        "downloadMs": 4.7999999999999545,
+        "totalMs": 1376.5,
+        "transferBytes": 2984,
+        "resourceBytes": 29574
+      }
+    },
+    {
+      "round": 5,
+      "orderIndex": 21,
+      "pageId": "796016",
+      "name": "direct-simple-cache-on-slow-3g",
+      "approach": "direct",
+      "query": "simple",
+      "cache": "on",
+      "device": "slow-3g",
+      "analysisId": "93340560",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340560",
+      "triggeredAt": "2026-12-09T14:29:41.636Z",
+      "finishedAt": "2026-12-09T14:31:46.661Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 406.2,
+        "tcpMs": 405.80000000000007,
+        "sslMs": 565.7,
+        "ttfbMs": 740.0999999999999,
+        "downloadMs": 11.300000000000182,
+        "totalMs": 2130.8,
+        "transferBytes": 496,
+        "resourceBytes": 284
+      }
+    },
+    {
+      "round": 5,
+      "orderIndex": 22,
+      "pageId": "796015",
+      "name": "direct-simple-cache-off-slow-3g",
+      "approach": "direct",
+      "query": "simple",
+      "cache": "off",
+      "device": "slow-3g",
+      "analysisId": "93340561",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340561",
+      "triggeredAt": "2026-12-09T14:29:42.171Z",
+      "finishedAt": "2026-12-09T14:31:47.173Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 403,
+        "tcpMs": 405.8,
+        "sslMs": 563.5,
+        "ttfbMs": 1040.9,
+        "downloadMs": 11.5,
+        "totalMs": 2427.4,
+        "transferBytes": 503,
+        "resourceBytes": 285
+      }
+    },
+    {
+      "round": 5,
+      "orderIndex": 23,
+      "pageId": "796007",
+      "name": "direct-simple-cache-off-throttling-off",
+      "approach": "direct",
+      "query": "simple",
+      "cache": "off",
+      "device": "baseline",
+      "analysisId": "93340562",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340562",
+      "triggeredAt": "2026-12-09T14:29:42.582Z",
+      "finishedAt": "2026-12-09T14:31:47.687Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": null,
+        "tcpMs": 3.2,
+        "sslMs": 11.1,
+        "ttfbMs": 696.6999999999999,
+        "downloadMs": 0.7000000000000455,
+        "totalMs": 713,
+        "transferBytes": 493,
+        "resourceBytes": 285
+      }
+    },
+    {
+      "round": 5,
+      "orderIndex": 24,
+      "pageId": "796020",
+      "name": "sdk-simple-cache-off-slow-3g",
+      "approach": "sdk",
+      "query": "simple",
+      "cache": "off",
+      "device": "slow-3g",
+      "analysisId": "93340563",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340563",
+      "triggeredAt": "2026-12-09T14:29:43.066Z",
+      "finishedAt": "2026-12-09T14:31:48.198Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 432.4,
+        "tcpMs": 406.40000000000003,
+        "sslMs": 567.3000000000001,
+        "ttfbMs": 1051.6,
+        "downloadMs": 10.099999999999909,
+        "totalMs": 2469.6,
+        "transferBytes": 494,
+        "resourceBytes": 283
+      }
+    },
+    {
+      "round": 5,
+      "orderIndex": 25,
+      "pageId": "796081",
+      "name": "direct-complex-cache-on-fast-4g",
+      "approach": "direct",
+      "query": "complex",
+      "cache": "on",
+      "device": "fast-4g",
+      "analysisId": "93340564",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340564",
+      "triggeredAt": "2026-12-09T14:29:43.683Z",
+      "finishedAt": "2026-12-09T14:31:48.612Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 34.4,
+        "tcpMs": 42.50000000000001,
+        "sslMs": 54,
+        "ttfbMs": 284.5,
+        "downloadMs": 2.8000000000000114,
+        "totalMs": 419.7,
+        "transferBytes": 2983,
+        "resourceBytes": 29574
+      }
+    },
+    {
+      "round": 5,
+      "orderIndex": 26,
+      "pageId": "796009",
+      "name": "direct-complex-cache-off-throttling-off",
+      "approach": "direct",
+      "query": "complex",
+      "cache": "off",
+      "device": "baseline",
+      "analysisId": "93340565",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340565",
+      "triggeredAt": "2026-12-09T14:29:44.297Z",
+      "finishedAt": "2026-12-09T14:31:49.119Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": null,
+        "tcpMs": 2.6,
+        "sslMs": 11.399999999999999,
+        "ttfbMs": 613.5,
+        "downloadMs": 1,
+        "totalMs": 632.4,
+        "transferBytes": 2966,
+        "resourceBytes": 29575
+      }
+    },
+    {
+      "round": 5,
+      "orderIndex": 27,
+      "pageId": "795999",
+      "name": "direct-complex-cache-on-slow-4g",
+      "approach": "direct",
+      "query": "complex",
+      "cache": "on",
+      "device": "slow-4g",
+      "analysisId": "93340566",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340566",
+      "triggeredAt": "2026-12-09T14:29:44.706Z",
+      "finishedAt": "2026-12-09T14:31:49.631Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 146.20000000000002,
+        "tcpMs": 153.70000000000002,
+        "sslMs": 198.2,
+        "ttfbMs": 491.09999999999997,
+        "downloadMs": 15.399999999999977,
+        "totalMs": 1006.3,
+        "transferBytes": 2984,
+        "resourceBytes": 29574
+      }
+    },
+    {
+      "round": 5,
+      "orderIndex": 28,
+      "pageId": "796002",
+      "name": "sdk-simple-cache-on-slow-4g",
+      "approach": "sdk",
+      "query": "simple",
+      "cache": "on",
+      "device": "slow-4g",
+      "analysisId": "93340567",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340567",
+      "triggeredAt": "2026-12-09T14:29:45.115Z",
+      "finishedAt": "2026-12-09T14:31:50.143Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 143.5,
+        "tcpMs": 153.5,
+        "sslMs": 198,
+        "ttfbMs": 564.5999999999999,
+        "downloadMs": 4,
+        "totalMs": 1066.8,
+        "transferBytes": 494,
+        "resourceBytes": 280
+      }
+    },
+    {
+      "round": 5,
+      "orderIndex": 29,
+      "pageId": "796082",
+      "name": "sdk-simple-cache-on-fast-4g",
+      "approach": "sdk",
+      "query": "simple",
+      "cache": "on",
+      "device": "fast-4g",
+      "analysisId": "93340568",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340568",
+      "triggeredAt": "2026-12-09T14:29:46.139Z",
+      "finishedAt": "2026-12-09T14:31:50.565Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 37.3,
+        "tcpMs": 43.1,
+        "sslMs": 54,
+        "ttfbMs": 307.1,
+        "downloadMs": 1.1999999999999886,
+        "totalMs": 444.3,
+        "transferBytes": 492,
+        "resourceBytes": 281
+      }
+    },
+    {
+      "round": 5,
+      "orderIndex": 30,
+      "pageId": "796084",
+      "name": "sdk-complex-cache-off-fast-4g",
+      "approach": "sdk",
+      "query": "complex",
+      "cache": "off",
+      "device": "fast-4g",
+      "analysisId": "93340569",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340569",
+      "triggeredAt": "2026-12-09T14:29:46.555Z",
+      "finishedAt": "2026-12-09T14:31:51.008Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 33.1,
+        "tcpMs": 42.5,
+        "sslMs": 54.89999999999999,
+        "ttfbMs": 634.5,
+        "downloadMs": 3.1000000000000227,
+        "totalMs": 772.2,
+        "transferBytes": 2980,
+        "resourceBytes": 29571
+      }
+    },
+    {
+      "round": 5,
+      "orderIndex": 31,
+      "pageId": "796011",
+      "name": "sdk-simple-cache-off-throttling-off",
+      "approach": "sdk",
+      "query": "simple",
+      "cache": "off",
+      "device": "baseline",
+      "analysisId": "93340570",
+      "resultUrl": "https://www.debugbear.com/viewResult/93340570",
+      "triggeredAt": "2026-12-09T14:29:46.969Z",
+      "finishedAt": "2026-12-09T14:32:11.923Z",
+      "oneLineSummary": "Test failed",
+      "timing": {
+        "status": 200,
+        "dnsMs": 4.3,
+        "tcpMs": 4.8999999999999995,
+        "sslMs": 11.400000000000002,
+        "ttfbMs": 708.9,
+        "downloadMs": 0.8999999999999773,
+        "totalMs": 730.5,
+        "transferBytes": 494,
+        "resourceBytes": 282
+      }
+    }
+  ],
+  "summary": [
+    {
+      "key": "baseline | direct | complex | cache-off",
+      "n": 5,
+      "ttfbMs": {
+        "median": 613.5,
+        "p25": 602.1,
+        "p75": 679.4
+      },
+      "downloadMs": {
+        "median": 1,
+        "p25": 1,
+        "p75": 1.1
+      },
+      "totalMs": {
+        "median": 632.4,
+        "p25": 622.1,
+        "p75": 699.9
+      }
+    },
+    {
+      "key": "baseline | direct | complex | cache-on",
+      "n": 5,
+      "ttfbMs": {
+        "median": 285.6,
+        "p25": 271.2,
+        "p75": 289.8
+      },
+      "downloadMs": {
+        "median": 1.1,
+        "p25": 0.8,
+        "p75": 1.2
+      },
+      "totalMs": {
+        "median": 307,
+        "p25": 295,
+        "p75": 316.3
+      }
+    },
+    {
+      "key": "baseline | direct | simple | cache-off",
+      "n": 5,
+      "ttfbMs": {
+        "median": 575.5,
+        "p25": 572.3,
+        "p75": 676.9
+      },
+      "downloadMs": {
+        "median": 0.7,
+        "p25": 0.5,
+        "p75": 1
+      },
+      "totalMs": {
+        "median": 594.8,
+        "p25": 592.7,
+        "p75": 694.2
+      }
+    },
+    {
+      "key": "baseline | direct | simple | cache-on",
+      "n": 5,
+      "ttfbMs": {
+        "median": 284.3,
+        "p25": 277.3,
+        "p75": 316.6
+      },
+      "downloadMs": {
+        "median": 0.8,
+        "p25": 0.7,
+        "p75": 1
+      },
+      "totalMs": {
+        "median": 303.2,
+        "p25": 295.6,
+        "p75": 345.4
+      }
+    },
+    {
+      "key": "baseline | sdk | complex | cache-off",
+      "n": 5,
+      "ttfbMs": {
+        "median": 638.5,
+        "p25": 637.7,
+        "p75": 655
+      },
+      "downloadMs": {
+        "median": 0.9,
+        "p25": 0.7,
+        "p75": 1
+      },
+      "totalMs": {
+        "median": 672.6,
+        "p25": 658.9,
+        "p75": 693.8
+      }
+    },
+    {
+      "key": "baseline | sdk | complex | cache-on",
+      "n": 5,
+      "ttfbMs": {
+        "median": 263.9,
+        "p25": 260.7,
+        "p75": 270.7
+      },
+      "downloadMs": {
+        "median": 1,
+        "p25": 0.9,
+        "p75": 1.5
+      },
+      "totalMs": {
+        "median": 282,
+        "p25": 281.4,
+        "p75": 293
+      }
+    },
+    {
+      "key": "baseline | sdk | simple | cache-off",
+      "n": 5,
+      "ttfbMs": {
+        "median": 619.9,
+        "p25": 605.3,
+        "p75": 708.9
+      },
+      "downloadMs": {
+        "median": 0.7,
+        "p25": 0.7,
+        "p75": 0.9
+      },
+      "totalMs": {
+        "median": 637,
+        "p25": 623.1,
+        "p75": 730.5
+      }
+    },
+    {
+      "key": "baseline | sdk | simple | cache-on",
+      "n": 5,
+      "ttfbMs": {
+        "median": 270.2,
+        "p25": 258.6,
+        "p75": 325.4
+      },
+      "downloadMs": {
+        "median": 1.1,
+        "p25": 0.9,
+        "p75": 1.3
+      },
+      "totalMs": {
+        "median": 288,
+        "p25": 280.2,
+        "p75": 346.3
+      }
+    },
+    {
+      "key": "fast-4g | direct | complex | cache-off",
+      "n": 5,
+      "ttfbMs": {
+        "median": 660.4,
+        "p25": 657.2,
+        "p75": 744.3
+      },
+      "downloadMs": {
+        "median": 3.5,
+        "p25": 3,
+        "p75": 4.8
+      },
+      "totalMs": {
+        "median": 799,
+        "p25": 797.1,
+        "p75": 885.8
+      }
+    },
+    {
+      "key": "fast-4g | direct | complex | cache-on",
+      "n": 5,
+      "ttfbMs": {
+        "median": 302.1,
+        "p25": 284.5,
+        "p75": 330.1
+      },
+      "downloadMs": {
+        "median": 3,
+        "p25": 2.8,
+        "p75": 3.3
+      },
+      "totalMs": {
+        "median": 441.8,
+        "p25": 419.7,
+        "p75": 465.2
+      }
+    },
+    {
+      "key": "fast-4g | direct | simple | cache-off",
+      "n": 5,
+      "ttfbMs": {
+        "median": 615.5,
+        "p25": 614.5,
+        "p75": 703.6
+      },
+      "downloadMs": {
+        "median": 0.6,
+        "p25": 0.6,
+        "p75": 0.8
+      },
+      "totalMs": {
+        "median": 754,
+        "p25": 753.1,
+        "p75": 840.7
+      }
+    },
+    {
+      "key": "fast-4g | direct | simple | cache-on",
+      "n": 5,
+      "ttfbMs": {
+        "median": 308.5,
+        "p25": 303.8,
+        "p75": 310.3
+      },
+      "downloadMs": {
+        "median": 0.8,
+        "p25": 0.8,
+        "p75": 0.9
+      },
+      "totalMs": {
+        "median": 445.5,
+        "p25": 444,
+        "p75": 446.6
+      }
+    },
+    {
+      "key": "fast-4g | sdk | complex | cache-off",
+      "n": 5,
+      "ttfbMs": {
+        "median": 658.7,
+        "p25": 634.5,
+        "p75": 681.7
+      },
+      "downloadMs": {
+        "median": 3.8,
+        "p25": 3.1,
+        "p75": 3.9
+      },
+      "totalMs": {
+        "median": 793.7,
+        "p25": 772.2,
+        "p75": 824.1
+      }
+    },
+    {
+      "key": "fast-4g | sdk | complex | cache-on",
+      "n": 5,
+      "ttfbMs": {
+        "median": 291.1,
+        "p25": 290,
+        "p75": 299.3
+      },
+      "downloadMs": {
+        "median": 3.4,
+        "p25": 3.2,
+        "p75": 4
+      },
+      "totalMs": {
+        "median": 432.3,
+        "p25": 431,
+        "p75": 440.2
+      }
+    },
+    {
+      "key": "fast-4g | sdk | simple | cache-off",
+      "n": 5,
+      "ttfbMs": {
+        "median": 625,
+        "p25": 617.9,
+        "p75": 664.7
+      },
+      "downloadMs": {
+        "median": 0.7,
+        "p25": 0.7,
+        "p75": 0.7
+      },
+      "totalMs": {
+        "median": 762.3,
+        "p25": 755.7,
+        "p75": 800.6
+      }
+    },
+    {
+      "key": "fast-4g | sdk | simple | cache-on",
+      "n": 5,
+      "ttfbMs": {
+        "median": 313.7,
+        "p25": 307.1,
+        "p75": 324.6
+      },
+      "downloadMs": {
+        "median": 0.8,
+        "p25": 0.8,
+        "p75": 1.2
+      },
+      "totalMs": {
+        "median": 456.1,
+        "p25": 444.3,
+        "p75": 463.9
+      }
+    },
+    {
+      "key": "slow-3g | direct | complex | cache-off",
+      "n": 5,
+      "ttfbMs": {
+        "median": 1037.7,
+        "p25": 1020.5,
+        "p75": 1064.5
+      },
+      "downloadMs": {
+        "median": 60.7,
+        "p25": 60.5,
+        "p75": 60.8
+      },
+      "totalMs": {
+        "median": 2502.8,
+        "p25": 2455.5,
+        "p75": 2512.7
+      }
+    },
+    {
+      "key": "slow-3g | direct | complex | cache-on",
+      "n": 5,
+      "ttfbMs": {
+        "median": 700.5,
+        "p25": 671.1,
+        "p75": 709.6
+      },
+      "downloadMs": {
+        "median": 60,
+        "p25": 59,
+        "p75": 60.3
+      },
+      "totalMs": {
+        "median": 2146.2,
+        "p25": 2106,
+        "p75": 2294
+      }
+    },
+    {
+      "key": "slow-3g | direct | simple | cache-off",
+      "n": 5,
+      "ttfbMs": {
+        "median": 1015.9,
+        "p25": 988.4,
+        "p75": 1040.9
+      },
+      "downloadMs": {
+        "median": 11.5,
+        "p25": 11.4,
+        "p75": 11.6
+      },
+      "totalMs": {
+        "median": 2399.7,
+        "p25": 2378.2,
+        "p75": 2427.4
+      }
+    },
+    {
+      "key": "slow-3g | direct | simple | cache-on",
+      "n": 5,
+      "ttfbMs": {
+        "median": 680,
+        "p25": 678.8,
+        "p75": 686.2
+      },
+      "downloadMs": {
+        "median": 11.3,
+        "p25": 10.2,
+        "p75": 11.4
+      },
+      "totalMs": {
+        "median": 2079.3,
+        "p25": 2071.3,
+        "p75": 2085.2
+      }
+    },
+    {
+      "key": "slow-3g | sdk | complex | cache-off",
+      "n": 5,
+      "ttfbMs": {
+        "median": 1068.8,
+        "p25": 1063.8,
+        "p75": 1079.5
+      },
+      "downloadMs": {
+        "median": 61,
+        "p25": 60.7,
+        "p75": 61.2
+      },
+      "totalMs": {
+        "median": 2503.9,
+        "p25": 2500.5,
+        "p75": 2520.2
+      }
+    },
+    {
+      "key": "slow-3g | sdk | complex | cache-on",
+      "n": 5,
+      "ttfbMs": {
+        "median": 706.8,
+        "p25": 691.4,
+        "p75": 713.9
+      },
+      "downloadMs": {
+        "median": 60.2,
+        "p25": 60.2,
+        "p75": 61.4
+      },
+      "totalMs": {
+        "median": 2143.1,
+        "p25": 2127.9,
+        "p75": 2148.1
+      }
+    },
+    {
+      "key": "slow-3g | sdk | simple | cache-off",
+      "n": 5,
+      "ttfbMs": {
+        "median": 1018.6,
+        "p25": 1005.2,
+        "p75": 1051.6
+      },
+      "downloadMs": {
+        "median": 10.1,
+        "p25": 9.5,
+        "p75": 11.3
+      },
+      "totalMs": {
+        "median": 2397.9,
+        "p25": 2394.1,
+        "p75": 2469.6
+      }
+    },
+    {
+      "key": "slow-3g | sdk | simple | cache-on",
+      "n": 5,
+      "ttfbMs": {
+        "median": 687.2,
+        "p25": 666.7,
+        "p75": 694.9
+      },
+      "downloadMs": {
+        "median": 11.5,
+        "p25": 10.2,
+        "p75": 11.5
+      },
+      "totalMs": {
+        "median": 2083.1,
+        "p25": 2047,
+        "p75": 2092.5
+      }
+    },
+    {
+      "key": "slow-4g | direct | complex | cache-off",
+      "n": 5,
+      "ttfbMs": {
+        "median": 755.1,
+        "p25": 751.5,
+        "p75": 785.6
+      },
+      "downloadMs": {
+        "median": 15.2,
+        "p25": 15.2,
+        "p75": 15.2
+      },
+      "totalMs": {
+        "median": 1273.8,
+        "p25": 1269.2,
+        "p75": 1301.7
+      }
+    },
+    {
+      "key": "slow-4g | direct | complex | cache-on",
+      "n": 5,
+      "ttfbMs": {
+        "median": 429.5,
+        "p25": 407.2,
+        "p75": 491.1
+      },
+      "downloadMs": {
+        "median": 15.4,
+        "p25": 14.6,
+        "p75": 15.4
+      },
+      "totalMs": {
+        "median": 944.2,
+        "p25": 922.8,
+        "p75": 1006.3
+      }
+    },
+    {
+      "key": "slow-4g | direct | simple | cache-off",
+      "n": 5,
+      "ttfbMs": {
+        "median": 749.8,
+        "p25": 731.3,
+        "p75": 774.6
+      },
+      "downloadMs": {
+        "median": 3,
+        "p25": 2.5,
+        "p75": 4.2
+      },
+      "totalMs": {
+        "median": 1254.9,
+        "p25": 1244.9,
+        "p75": 1276.8
+      }
+    },
+    {
+      "key": "slow-4g | direct | simple | cache-on",
+      "n": 5,
+      "ttfbMs": {
+        "median": 418.2,
+        "p25": 410,
+        "p75": 421.7
+      },
+      "downloadMs": {
+        "median": 3,
+        "p25": 2.7,
+        "p75": 3
+      },
+      "totalMs": {
+        "median": 920.6,
+        "p25": 915.9,
+        "p75": 922.9
+      }
+    },
+    {
+      "key": "slow-4g | sdk | complex | cache-off",
+      "n": 5,
+      "ttfbMs": {
+        "median": 794.8,
+        "p25": 759.6,
+        "p75": 805.5
+      },
+      "downloadMs": {
+        "median": 15.2,
+        "p25": 15,
+        "p75": 15.3
+      },
+      "totalMs": {
+        "median": 1313.1,
+        "p25": 1275,
+        "p75": 1320.1
+      }
+    },
+    {
+      "key": "slow-4g | sdk | complex | cache-on",
+      "n": 5,
+      "ttfbMs": {
+        "median": 449.3,
+        "p25": 439.1,
+        "p75": 510
+      },
+      "downloadMs": {
+        "median": 15.2,
+        "p25": 15.1,
+        "p75": 15.3
+      },
+      "totalMs": {
+        "median": 966.4,
+        "p25": 956.6,
+        "p75": 1025.4
+      }
+    },
+    {
+      "key": "slow-4g | sdk | simple | cache-off",
+      "n": 5,
+      "ttfbMs": {
+        "median": 736.5,
+        "p25": 727.4,
+        "p75": 747
+      },
+      "downloadMs": {
+        "median": 3.4,
+        "p25": 2.9,
+        "p75": 3.9
+      },
+      "totalMs": {
+        "median": 1243.9,
+        "p25": 1232.5,
+        "p75": 1250.8
+      }
+    },
+    {
+      "key": "slow-4g | sdk | simple | cache-on",
+      "n": 5,
+      "ttfbMs": {
+        "median": 432.3,
+        "p25": 422.7,
+        "p75": 435.3
+      },
+      "downloadMs": {
+        "median": 3,
+        "p25": 3,
+        "p75": 3.2
+      },
+      "totalMs": {
+        "median": 938.9,
+        "p25": 925.2,
+        "p75": 939.2
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "device": "baseline",
+      "query": "simple",
+      "cache": "off",
+      "nDirect": 5,
+      "nSdk": 5,
+      "ttfbMs": {
+        "directMedian": 575.5,
+        "sdkMedian": 619.9,
+        "sdkVsDirectPct": 7.7
+      },
+      "downloadMs": {
+        "directMedian": 0.7,
+        "sdkMedian": 0.7,
+        "sdkVsDirectPct": 0
+      },
+      "totalMs": {
+        "directMedian": 594.8,
+        "sdkMedian": 637,
+        "sdkVsDirectPct": 7.1
+      }
+    },
+    {
+      "device": "baseline",
+      "query": "simple",
+      "cache": "on",
+      "nDirect": 5,
+      "nSdk": 5,
+      "ttfbMs": {
+        "directMedian": 284.3,
+        "sdkMedian": 270.2,
+        "sdkVsDirectPct": -5
+      },
+      "downloadMs": {
+        "directMedian": 0.8,
+        "sdkMedian": 1.1,
+        "sdkVsDirectPct": 37.5
+      },
+      "totalMs": {
+        "directMedian": 303.2,
+        "sdkMedian": 288,
+        "sdkVsDirectPct": -5
+      }
+    },
+    {
+      "device": "baseline",
+      "query": "complex",
+      "cache": "off",
+      "nDirect": 5,
+      "nSdk": 5,
+      "ttfbMs": {
+        "directMedian": 613.5,
+        "sdkMedian": 638.5,
+        "sdkVsDirectPct": 4.1
+      },
+      "downloadMs": {
+        "directMedian": 1,
+        "sdkMedian": 0.9,
+        "sdkVsDirectPct": -10
+      },
+      "totalMs": {
+        "directMedian": 632.4,
+        "sdkMedian": 672.6,
+        "sdkVsDirectPct": 6.4
+      }
+    },
+    {
+      "device": "baseline",
+      "query": "complex",
+      "cache": "on",
+      "nDirect": 5,
+      "nSdk": 5,
+      "ttfbMs": {
+        "directMedian": 285.6,
+        "sdkMedian": 263.9,
+        "sdkVsDirectPct": -7.6
+      },
+      "downloadMs": {
+        "directMedian": 1.1,
+        "sdkMedian": 1,
+        "sdkVsDirectPct": -9.1
+      },
+      "totalMs": {
+        "directMedian": 307,
+        "sdkMedian": 282,
+        "sdkVsDirectPct": -8.1
+      }
+    },
+    {
+      "device": "fast-4g",
+      "query": "simple",
+      "cache": "off",
+      "nDirect": 5,
+      "nSdk": 5,
+      "ttfbMs": {
+        "directMedian": 615.5,
+        "sdkMedian": 625,
+        "sdkVsDirectPct": 1.5
+      },
+      "downloadMs": {
+        "directMedian": 0.6,
+        "sdkMedian": 0.7,
+        "sdkVsDirectPct": 16.7
+      },
+      "totalMs": {
+        "directMedian": 754,
+        "sdkMedian": 762.3,
+        "sdkVsDirectPct": 1.1
+      }
+    },
+    {
+      "device": "fast-4g",
+      "query": "simple",
+      "cache": "on",
+      "nDirect": 5,
+      "nSdk": 5,
+      "ttfbMs": {
+        "directMedian": 308.5,
+        "sdkMedian": 313.7,
+        "sdkVsDirectPct": 1.7
+      },
+      "downloadMs": {
+        "directMedian": 0.8,
+        "sdkMedian": 0.8,
+        "sdkVsDirectPct": 0
+      },
+      "totalMs": {
+        "directMedian": 445.5,
+        "sdkMedian": 456.1,
+        "sdkVsDirectPct": 2.4
+      }
+    },
+    {
+      "device": "fast-4g",
+      "query": "complex",
+      "cache": "off",
+      "nDirect": 5,
+      "nSdk": 5,
+      "ttfbMs": {
+        "directMedian": 660.4,
+        "sdkMedian": 658.7,
+        "sdkVsDirectPct": -0.3
+      },
+      "downloadMs": {
+        "directMedian": 3.5,
+        "sdkMedian": 3.8,
+        "sdkVsDirectPct": 8.6
+      },
+      "totalMs": {
+        "directMedian": 799,
+        "sdkMedian": 793.7,
+        "sdkVsDirectPct": -0.7
+      }
+    },
+    {
+      "device": "fast-4g",
+      "query": "complex",
+      "cache": "on",
+      "nDirect": 5,
+      "nSdk": 5,
+      "ttfbMs": {
+        "directMedian": 302.1,
+        "sdkMedian": 291.1,
+        "sdkVsDirectPct": -3.6
+      },
+      "downloadMs": {
+        "directMedian": 3,
+        "sdkMedian": 3.4,
+        "sdkVsDirectPct": 13.3
+      },
+      "totalMs": {
+        "directMedian": 441.8,
+        "sdkMedian": 432.3,
+        "sdkVsDirectPct": -2.2
+      }
+    },
+    {
+      "device": "slow-4g",
+      "query": "simple",
+      "cache": "off",
+      "nDirect": 5,
+      "nSdk": 5,
+      "ttfbMs": {
+        "directMedian": 749.8,
+        "sdkMedian": 736.5,
+        "sdkVsDirectPct": -1.8
+      },
+      "downloadMs": {
+        "directMedian": 3,
+        "sdkMedian": 3.4,
+        "sdkVsDirectPct": 13.3
+      },
+      "totalMs": {
+        "directMedian": 1254.9,
+        "sdkMedian": 1243.9,
+        "sdkVsDirectPct": -0.9
+      }
+    },
+    {
+      "device": "slow-4g",
+      "query": "simple",
+      "cache": "on",
+      "nDirect": 5,
+      "nSdk": 5,
+      "ttfbMs": {
+        "directMedian": 418.2,
+        "sdkMedian": 432.3,
+        "sdkVsDirectPct": 3.4
+      },
+      "downloadMs": {
+        "directMedian": 3,
+        "sdkMedian": 3,
+        "sdkVsDirectPct": 0
+      },
+      "totalMs": {
+        "directMedian": 920.6,
+        "sdkMedian": 938.9,
+        "sdkVsDirectPct": 2
+      }
+    },
+    {
+      "device": "slow-4g",
+      "query": "complex",
+      "cache": "off",
+      "nDirect": 5,
+      "nSdk": 5,
+      "ttfbMs": {
+        "directMedian": 755.1,
+        "sdkMedian": 794.8,
+        "sdkVsDirectPct": 5.3
+      },
+      "downloadMs": {
+        "directMedian": 15.2,
+        "sdkMedian": 15.2,
+        "sdkVsDirectPct": 0
+      },
+      "totalMs": {
+        "directMedian": 1273.8,
+        "sdkMedian": 1313.1,
+        "sdkVsDirectPct": 3.1
+      }
+    },
+    {
+      "device": "slow-4g",
+      "query": "complex",
+      "cache": "on",
+      "nDirect": 5,
+      "nSdk": 5,
+      "ttfbMs": {
+        "directMedian": 429.5,
+        "sdkMedian": 449.3,
+        "sdkVsDirectPct": 4.6
+      },
+      "downloadMs": {
+        "directMedian": 15.4,
+        "sdkMedian": 15.2,
+        "sdkVsDirectPct": -1.3
+      },
+      "totalMs": {
+        "directMedian": 944.2,
+        "sdkMedian": 966.4,
+        "sdkVsDirectPct": 2.4
+      }
+    },
+    {
+      "device": "slow-3g",
+      "query": "simple",
+      "cache": "off",
+      "nDirect": 5,
+      "nSdk": 5,
+      "ttfbMs": {
+        "directMedian": 1015.9,
+        "sdkMedian": 1018.6,
+        "sdkVsDirectPct": 0.3
+      },
+      "downloadMs": {
+        "directMedian": 11.5,
+        "sdkMedian": 10.1,
+        "sdkVsDirectPct": -12.2
+      },
+      "totalMs": {
+        "directMedian": 2399.7,
+        "sdkMedian": 2397.9,
+        "sdkVsDirectPct": -0.1
+      }
+    },
+    {
+      "device": "slow-3g",
+      "query": "simple",
+      "cache": "on",
+      "nDirect": 5,
+      "nSdk": 5,
+      "ttfbMs": {
+        "directMedian": 680,
+        "sdkMedian": 687.2,
+        "sdkVsDirectPct": 1.1
+      },
+      "downloadMs": {
+        "directMedian": 11.3,
+        "sdkMedian": 11.5,
+        "sdkVsDirectPct": 1.8
+      },
+      "totalMs": {
+        "directMedian": 2079.3,
+        "sdkMedian": 2083.1,
+        "sdkVsDirectPct": 0.2
+      }
+    },
+    {
+      "device": "slow-3g",
+      "query": "complex",
+      "cache": "off",
+      "nDirect": 5,
+      "nSdk": 5,
+      "ttfbMs": {
+        "directMedian": 1037.7,
+        "sdkMedian": 1068.8,
+        "sdkVsDirectPct": 3
+      },
+      "downloadMs": {
+        "directMedian": 60.7,
+        "sdkMedian": 61,
+        "sdkVsDirectPct": 0.5
+      },
+      "totalMs": {
+        "directMedian": 2502.8,
+        "sdkMedian": 2503.9,
+        "sdkVsDirectPct": 0
+      }
+    },
+    {
+      "device": "slow-3g",
+      "query": "complex",
+      "cache": "on",
+      "nDirect": 5,
+      "nSdk": 5,
+      "ttfbMs": {
+        "directMedian": 700.5,
+        "sdkMedian": 706.8,
+        "sdkVsDirectPct": 0.9
+      },
+      "downloadMs": {
+        "directMedian": 60,
+        "sdkMedian": 60.2,
+        "sdkVsDirectPct": 0.3
+      },
+      "totalMs": {
+        "directMedian": 2146.2,
+        "sdkMedian": 2143.1,
+        "sdkVsDirectPct": -0.1
+      }
+    }
+  ]
+}

@@ -58,14 +58,23 @@ export async function runHarness(
 
     const ms = performance.now() - start;
 
-    return NextResponse.json({
-      path,
-      query: name,
-      cache,
-      ms,
-      bytes,
-      ...(includePayload ? { data } : {}),
-    });
+    // Same value as the body's `ms`, exposed as a header so DebugBear can
+    // read it per request (its request log includes response headers).
+    return NextResponse.json(
+      {
+        path,
+        query: name,
+        cache,
+        ms,
+        bytes,
+        ...(includePayload ? { data } : {}),
+      },
+      {
+        headers: {
+          "Server-Timing": `upstream;dur=${ms.toFixed(2)}`,
+        },
+      },
+    );
   } catch (e) {
     return NextResponse.json(
       {
