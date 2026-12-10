@@ -1,0 +1,174 @@
+{
+  "base": "https://opti-graph-bench.vercel.app",
+  "cache": false,
+  "payload": true,
+  "profile": "baseline",
+  "networkProfile": {
+    "offline": false,
+    "latency": 2,
+    "downloadThroughput": 13107200,
+    "uploadThroughput": 13107200
+  },
+  "cpuRate": 1,
+  "runs": 40,
+  "warmup": 3,
+  "rounds": 3,
+  "results": [
+    {
+      "path": "direct",
+      "query": "simple",
+      "expectedRuns": 120,
+      "successfulRuns": 120,
+      "failedRuns": 0,
+      "bytes": 194,
+      "bytesConsistent": true,
+      "upstreamMs": {
+        "min": 293.9518880000105,
+        "median": 317.30711699999665,
+        "p95": 342.70535999999265,
+        "max": 382.8521529999998,
+        "mean": 318.5180974083333
+      },
+      "totalMs": {
+        "min": 552.7999999523163,
+        "median": 600.0999999046326,
+        "p95": 661,
+        "max": 688.8000001907349,
+        "mean": 605.467499991258
+      },
+      "downloadMs": {
+        "min": 552.7999999523163,
+        "median": 600.0999999046326,
+        "p95": 661,
+        "max": 688.8000001907349,
+        "mean": 605.445833325386
+      },
+      "parseMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0.10000014305114746,
+        "max": 0.10000014305114746,
+        "mean": 0.02166666587193807
+      },
+      "transferBytes": 508,
+      "errors": []
+    },
+    {
+      "path": "sdk",
+      "query": "simple",
+      "expectedRuns": 120,
+      "successfulRuns": 120,
+      "failedRuns": 0,
+      "bytes": 194,
+      "bytesConsistent": true,
+      "upstreamMs": {
+        "min": 293.5048999999999,
+        "median": 318.35102200000256,
+        "p95": 376.3714289999989,
+        "max": 572.130290000001,
+        "mean": 327.1270031249996
+      },
+      "totalMs": {
+        "min": 550.5,
+        "median": 607.7000000476837,
+        "p95": 707.8000001907349,
+        "max": 871,
+        "mean": 618.7624999940396
+      },
+      "downloadMs": {
+        "min": 550.5,
+        "median": 607.7000000476837,
+        "p95": 707.8000001907349,
+        "max": 871,
+        "mean": 618.7391666531563
+      },
+      "parseMs": {
+        "min": 0,
+        "median": 0,
+        "p95": 0.10000014305114746,
+        "max": 0.10000014305114746,
+        "mean": 0.023333340883255005
+      },
+      "transferBytes": 500,
+      "errors": []
+    },
+    {
+      "path": "direct",
+      "query": "complex",
+      "expectedRuns": 120,
+      "successfulRuns": 120,
+      "failedRuns": 0,
+      "bytes": 29480,
+      "bytesConsistent": true,
+      "upstreamMs": {
+        "min": 313.3477530000382,
+        "median": 338.9590390000376,
+        "p95": 374.87747300000046,
+        "max": 834.7279140000464,
+        "mean": 346.2312290083321
+      },
+      "totalMs": {
+        "min": 571.5,
+        "median": 618.4999997615814,
+        "p95": 672.9000000953674,
+        "max": 1122.2999999523163,
+        "mean": 626.0441666622957
+      },
+      "downloadMs": {
+        "min": 571.4000000953674,
+        "median": 618.3999998569489,
+        "p95": 672.7000000476837,
+        "max": 1122,
+        "mean": 625.8425000011921
+      },
+      "parseMs": {
+        "min": 0,
+        "median": 0.20000004768371582,
+        "p95": 0.39999985694885254,
+        "max": 0.7000000476837158,
+        "mean": 0.20166666110356649
+      },
+      "transferBytes": 2976,
+      "errors": []
+    },
+    {
+      "path": "sdk",
+      "query": "complex",
+      "expectedRuns": 120,
+      "successfulRuns": 120,
+      "failedRuns": 0,
+      "bytes": 29480,
+      "bytesConsistent": true,
+      "upstreamMs": {
+        "min": 317.25468999997247,
+        "median": 339.47040600000764,
+        "p95": 382.809752000001,
+        "max": 493.9607240000041,
+        "mean": 345.1821648000007
+      },
+      "totalMs": {
+        "min": 577.0999999046326,
+        "median": 623.2000000476837,
+        "p95": 685.6000001430511,
+        "max": 772.7000000476837,
+        "mean": 626.191666662693
+      },
+      "downloadMs": {
+        "min": 576.7000000476837,
+        "median": 623,
+        "p95": 685.5,
+        "max": 772.4000000953674,
+        "mean": 625.9816666702429
+      },
+      "parseMs": {
+        "min": 0,
+        "median": 0.20000004768371582,
+        "p95": 0.39999985694885254,
+        "max": 0.5,
+        "mean": 0.20999999245007833
+      },
+      "transferBytes": 2991,
+      "errors": []
+    }
+  ]
+}
